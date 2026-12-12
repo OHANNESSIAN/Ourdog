@@ -6,7 +6,7 @@
   <title>OurDog — Curated Top 10 Goods for Dogs</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-ivory: #FAF8F5;
@@ -84,15 +84,16 @@
       text-decoration: none;
       color: var(--hunter);
       margin: 0 auto;
+      gap: 4px;
     }
-    .logo-script {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-style: italic;
-      font-weight: 700;
-      font-size: 29px;
+    .logo-wordmark {
+      font-family: 'Fraunces', Georgia, serif;
+      font-weight: 600;
+      font-size: 22px;
       line-height: 1;
       color: var(--hunter);
-      letter-spacing: -0.02em;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
     }
     .icon-btn {
       background: var(--bg-card);
@@ -401,13 +402,13 @@
     <div class="header-inner">
       <button class="icon-btn" onclick="scrollToBrands()">10 Brands</button>
       <a href="#top" class="brand-lockup" aria-label="OurDog Home">
-        <!-- Refined Minimal Gold Hound Emblem (Concept 02) -->
-        <svg width="38" height="24" viewBox="0 0 64 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-bottom:2px;">
-          <path d="M12 24C12 18 17 15 24 15H39L45 9C47 7 50 7 52 9L56 12C57 13 57 15 55 16L51 18L49 24V34H45V25H23V34H19V25L14 28L12 24Z" stroke="#C59B27" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M45 10L43 16" stroke="#C59B27" stroke-width="2" stroke-linecap="round"/>
-          <path d="M12 21L7 17" stroke="#C59B27" stroke-width="2.4" stroke-linecap="round"/>
+        <!-- Concept 01 Sitting Dog Line-Art Emblem -->
+        <svg width="42" height="36" viewBox="0 0 64 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M22 48C17 45 14 39 15 32C16 26 20 21 25 19L27 11C28 8 31 6 34 6C37 6 39 8 40 10L45 12C47 13 48 15 47 17L42 19V25C42 29 40 32 37 34L40 48H35L32 36H26L24 48H19L21 37C17 39 15 43 16 48H22Z" stroke="#1B4332" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M15 34C11 32 9 28 10 24C11 21 13 20 15 21" stroke="#1B4332" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M34 11V14" stroke="#1B4332" stroke-width="2.2" stroke-linecap="round"/>
         </svg>
-        <span class="logo-script">Our Dog</span>
+        <span class="logo-wordmark">OUR DOG</span>
       </a>
       <button class="icon-btn" onclick="toggleCart()">
         Bag <span class="cart-badge" id="cartCount">0</span>
