@@ -24,7 +24,6 @@
       --radius-md: 12px;
       --radius-pill: 999px;
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -33,7 +32,6 @@
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
     }
-
     /* Top Announcement & Sister Brand Switcher */
     .top-bar {
       background-color: var(--hunter);
@@ -61,11 +59,7 @@
       font-weight: 600;
       transition: 0.2s;
     }
-    .sister-switch a.active {
-      background: var(--bg-ivory);
-      color: var(--hunter);
-    }
-
+    .sister-switch a.active { background: var(--bg-ivory); color: var(--hunter); }
     /* Header */
     header {
       position: sticky;
@@ -100,14 +94,6 @@
       color: var(--hunter);
       letter-spacing: -0.02em;
     }
-    .logo-sub {
-      font-size: 9px;
-      font-weight: 700;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--hunter-muted);
-      margin-top: 3px;
-    }
     .icon-btn {
       background: var(--bg-card);
       border: 1px solid var(--border-soft);
@@ -131,14 +117,8 @@
       padding: 1px 6px;
       border-radius: var(--radius-pill);
     }
-
     /* Container */
-    .container {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 20px 16px 64px;
-    }
-
+    .container { max-width: 1120px; margin: 0 auto; padding: 20px 16px 64px; }
     /* Hero Banner */
     .hero {
       background: var(--bg-card);
@@ -168,9 +148,7 @@
       border-radius: var(--radius-pill);
       margin-bottom: 14px;
     }
-    .eyebrow-dot {
-      width: 7px; height: 7px; border-radius: 50%; background: var(--cherry);
-    }
+    .eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--cherry); }
     .hero h1 {
       font-family: 'Fraunces', Georgia, serif;
       font-size: 30px;
@@ -180,12 +158,7 @@
       color: var(--hunter);
     }
     @media (min-width: 768px) { .hero h1 { font-size: 40px; } }
-    .hero p {
-      color: var(--hunter-muted);
-      font-size: 15px;
-      margin-bottom: 20px;
-      max-width: 520px;
-    }
+    .hero p { color: var(--hunter-muted); font-size: 15px; margin-bottom: 20px; max-width: 520px; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
     .btn-primary {
       background: var(--hunter);
@@ -209,7 +182,6 @@
       font-size: 14px;
       cursor: pointer;
     }
-
     /* Anchor Spotlight Card */
     .spotlight-card {
       background: var(--bg-sage-tint);
@@ -225,13 +197,8 @@
       color: var(--cherry);
       margin-bottom: 6px;
     }
-    .spotlight-card h3 {
-      font-family: 'Fraunces', serif;
-      font-size: 21px;
-      margin-bottom: 6px;
-    }
+    .spotlight-card h3 { font-family: 'Fraunces', serif; font-size: 21px; margin-bottom: 6px; }
     .spotlight-card p { font-size: 13.5px; color: var(--hunter-muted); margin-bottom: 14px; }
-
     /* 10-Brand Roster Bar */
     .section-head {
       display: flex;
@@ -241,11 +208,7 @@
       flex-wrap: wrap;
       gap: 8px;
     }
-    .section-head h2 {
-      font-family: 'Fraunces', serif;
-      font-size: 22px;
-      font-weight: 600;
-    }
+    .section-head h2 { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 600; }
     .roster-pill-row {
       display: flex;
       gap: 8px;
@@ -267,26 +230,11 @@
       cursor: pointer;
       transition: 0.2s;
     }
-    .brand-pill.active {
-      background: var(--hunter);
-      color: var(--bg-ivory);
-      border-color: var(--hunter);
-    }
-    .brand-pill.open-slot {
-      border-style: dashed;
-      color: var(--hunter-muted);
-      background: transparent;
-    }
-
+    .brand-pill.active { background: var(--hunter); color: var(--bg-ivory); border-color: var(--hunter); }
+    .brand-pill.open-slot { border-style: dashed; color: var(--hunter-muted); background: transparent; }
     /* Product Grid */
-    .product-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-    }
-    @media (min-width: 768px) {
-      .product-grid { grid-template-columns: repeat(4, 1fr); gap: 20px; }
-    }
+    .product-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    @media (min-width: 768px) { .product-grid { grid-template-columns: repeat(4, 1fr); gap: 20px; } }
     .product-card {
       background: var(--bg-card);
       border: 1px solid var(--border-soft);
@@ -296,10 +244,7 @@
       flex-direction: column;
       transition: transform 0.2s, box-shadow 0.2s;
     }
-    .product-card:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-soft);
-    }
+    .product-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-soft); }
     .product-visual {
       aspect-ratio: 1 / 1;
       background: var(--bg-sage-tint);
@@ -334,12 +279,7 @@
       padding: 4px 8px;
       border-radius: var(--radius-pill);
     }
-    .product-body {
-      padding: 14px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
+    .product-body { padding: 14px; display: flex; flex-direction: column; flex: 1; }
     .product-brand {
       font-size: 11px;
       font-weight: 700;
@@ -348,12 +288,7 @@
       color: var(--hunter-mid);
       margin-bottom: 3px;
     }
-    .product-title {
-      font-size: 14.5px;
-      font-weight: 600;
-      margin-bottom: 6px;
-      color: var(--hunter);
-    }
+    .product-title { font-size: 14.5px; font-weight: 600; margin-bottom: 6px; color: var(--hunter); }
     .product-meta {
       margin-top: auto;
       display: flex;
@@ -373,7 +308,6 @@
       cursor: pointer;
     }
     .add-btn:hover { background: var(--cherry); }
-
     /* Brand Application Section */
     .apply-box {
       margin-top: 40px;
@@ -384,20 +318,10 @@
       display: grid;
       gap: 18px;
     }
-    @media (min-width: 768px) {
-      .apply-box { grid-template-columns: 1.2fr 1fr; padding: 36px; align-items: center; }
-    }
-    .apply-box h3 {
-      font-family: 'Fraunces', serif;
-      font-size: 24px;
-      margin-bottom: 8px;
-    }
+    @media (min-width: 768px) { .apply-box { grid-template-columns: 1.2fr 1fr; padding: 36px; align-items: center; } }
+    .apply-box h3 { font-family: 'Fraunces', serif; font-size: 24px; margin-bottom: 8px; }
     .apply-box p { color: #D8E6DF; font-size: 14px; }
-    .apply-form {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
+    .apply-form { display: flex; flex-direction: column; gap: 10px; }
     .apply-form input {
       padding: 12px 14px;
       border-radius: var(--radius-md);
@@ -417,7 +341,6 @@
       font-size: 14px;
       cursor: pointer;
     }
-
     /* Slide-out Cart Drawer */
     .drawer-backdrop {
       position: fixed;
@@ -456,11 +379,7 @@
       border-bottom: 1px solid var(--border-soft);
       font-size: 14px;
     }
-    .drawer-foot {
-      border-top: 1px solid var(--border-soft);
-      padding-top: 14px;
-    }
-
+    .drawer-foot { border-top: 1px solid var(--border-soft); padding-top: 14px; }
     footer {
       border-top: 1px solid var(--border-soft);
       padding: 28px 16px;
@@ -471,7 +390,6 @@
   </style>
 </head>
 <body>
-
   <div class="top-bar">
     <span>CURATED TOP 10 DOG BRANDS • FREE SHIPPING $75+</span>
     <div class="sister-switch">
@@ -479,11 +397,9 @@
       <a href="https://ourcat.com" title="Sister Store">OurCat</a>
     </div>
   </div>
-
   <header id="top">
     <div class="header-inner">
       <button class="icon-btn" onclick="scrollToBrands()">10 Brands</button>
-
       <a href="#top" class="brand-lockup" aria-label="OurDog Home">
         <!-- Refined Minimal Gold Hound Emblem (Concept 02) -->
         <svg width="38" height="24" viewBox="0 0 64 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-bottom:2px;">
@@ -492,15 +408,12 @@
           <path d="M12 21L7 17" stroke="#C59B27" stroke-width="2.4" stroke-linecap="round"/>
         </svg>
         <span class="logo-script">Our Dog</span>
-        <span class="logo-sub">• Curated Collection •</span>
       </a>
-
       <button class="icon-btn" onclick="toggleCart()">
         Bag <span class="cart-badge" id="cartCount">0</span>
       </button>
     </div>
   </header>
-
   <main class="container">
     <section class="hero">
       <div>
@@ -512,7 +425,6 @@
           <button class="btn-outline" onclick="filterBrand('RealBowl.com')">Explore RealBowl</button>
         </div>
       </div>
-
       <div class="spotlight-card">
         <div class="spotlight-tag">Founding Partner #01</div>
         <h3>RealBowl.com</h3>
@@ -520,14 +432,12 @@
         <button class="btn-primary" style="width:100%;" onclick="filterBrand('RealBowl.com')">View RealBowl Lineup →</button>
       </div>
     </section>
-
     <div class="section-head" id="brandsSection">
       <div>
         <h2>The 10-Brand Roster (5 Active • 5 Open Slots)</h2>
       </div>
       <span style="font-size:13px; color:var(--hunter-muted);">Tap a partner to filter</span>
     </div>
-
     <div class="roster-pill-row" id="brandFilters">
       <button class="brand-pill active" onclick="filterBrand('all', this)">All Brands (5)</button>
       <button class="brand-pill" onclick="filterBrand('RealBowl.com', this)">01. RealBowl.com ★</button>
@@ -537,9 +447,7 @@
       <button class="brand-pill" onclick="filterBrand('PurePaw Balm', this)">05. PurePaw Balm</button>
       <button class="brand-pill open-slot" onclick="document.getElementById('partnerForm').scrollIntoView({behavior:'smooth'})">+ 5 Open Brand Slots</button>
     </div>
-
     <section class="product-grid" id="productGrid"></section>
-
     <section class="apply-box" id="partnerForm">
       <div>
         <div style="font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--sage-accent); font-weight:700; margin-bottom:6px;">Wholesale & Brand Partnerships</div>
@@ -553,11 +461,9 @@
       </form>
     </section>
   </main>
-
   <footer>
     <strong>Our Dog</strong> • Curated Top 10 Dog Goods • Sister Store: <a href="https://ourcat.com" style="color:var(--hunter); font-weight:600;">OurCat.com</a>
   </footer>
-
   <!-- Shopping Bag Drawer -->
   <div class="drawer-backdrop" id="cartBackdrop" onclick="closeCartOnBackdrop(event)">
     <div class="drawer">
@@ -577,7 +483,6 @@
       </div>
     </div>
   </div>
-
   <script>
     const PRODUCTS = [
       { id: 1, brand: 'RealBowl.com', name: 'Weighted Deep-Dish Bowl (Large)', price: 54, badge: 'Anchor Partner', tag: 'Best Seller', icon: '🥣' },
@@ -589,7 +494,6 @@
       { id: 7, brand: 'PurePaw Balm', name: 'Beeswax & Shea Nose + Paw Salve', price: 22, badge: 'Slot 05', tag: '', icon: '🌿' },
       { id: 8, brand: 'RealBowl.com', name: 'Silicone Anti-Slip Floor Mat', price: 32, badge: 'Anchor Partner', tag: '', icon: '🟩' }
     ];
-
     let cart = [];
 
     function renderProducts(filter = 'all') {
@@ -607,4 +511,82 @@
             <div class="product-brand">${p.brand}</div>
             <div class="product-title">${p.name}</div>
             <div class="product-meta">
-  
+              <span class="price">$${p.price.toFixed(2)}</span>
+              <button class="add-btn" onclick="addToCart(${p.id})">Add</button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterBrand(brand, btnEl) {
+      renderProducts(brand);
+      document.querySelectorAll('#brandFilters .brand-pill').forEach(btn => btn.classList.remove('active'));
+      if (btnEl) {
+        btnEl.classList.add('active');
+      } else {
+        const matching = Array.from(document.querySelectorAll('#brandFilters .brand-pill')).find(
+          b => b.textContent.toLowerCase().includes(brand.toLowerCase()) || (brand === 'all' && b.textContent.includes('All Brands'))
+        );
+        if (matching) matching.classList.add('active');
+      }
+      document.getElementById('brandsSection').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function scrollToBrands() {
+      document.getElementById('brandsSection').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function addToCart(id) {
+      const product = PRODUCTS.find(p => p.id === id);
+      if (!product) return;
+      const existing = cart.find(item => item.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ ...product, qty: 1 });
+      }
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const count = cart.reduce((sum, item) => sum + item.qty, 0);
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      document.getElementById('cartCount').textContent = count;
+      document.getElementById('cartSubtotal').textContent = `$${subtotal.toFixed(2)}`;
+      const list = document.getElementById('cartItemsList');
+      if (!cart.length) {
+        list.innerHTML = `<p style="color:var(--hunter-muted); font-size:14px;">Your bag is currently empty.</p>`;
+        return;
+      }
+      list.innerHTML = cart.map(item => `
+        <div class="cart-item">
+          <div>
+            <strong>${item.name}</strong><br>
+            <span style="font-size:12px; color:var(--hunter-muted);">$${item.price.toFixed(2)} × ${item.qty}</span>
+          </div>
+          <strong>$${(item.price * item.qty).toFixed(2)}</strong>
+        </div>
+      `).join('');
+    }
+
+    function toggleCart() {
+      document.getElementById('cartBackdrop').classList.toggle('open');
+    }
+
+    function closeCartOnBackdrop(e) {
+      if (e.target.id === 'cartBackdrop') toggleCart();
+    }
+
+    function submitPartner(e) {
+      e.preventDefault();
+      const btn = document.getElementById('partnerSubmitBtn');
+      btn.textContent = 'Application Received';
+      btn.disabled = true;
+      e.target.reset();
+    }
+
+    renderProducts();
+  </script>
+</body>
+</html>
