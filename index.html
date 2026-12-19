@@ -84,6 +84,7 @@
       text-decoration: none;
       color: var(--hunter);
       margin: 0 auto;
+      background: transparent;
     }
     .brand-logo-img {
       height: 72px;
@@ -91,6 +92,9 @@
       display: block;
       object-fit: contain;
       mix-blend-mode: multiply;
+      filter: contrast(1.18) brightness(1.04);
+      -webkit-mask-image: radial-gradient(ellipse 88% 84% at 50% 50%, #000 68%, rgba(0,0,0,0.4) 86%, transparent 100%);
+      mask-image: radial-gradient(ellipse 88% 84% at 50% 50%, #000 68%, rgba(0,0,0,0.4) 86%, transparent 100%);
     }
     .icon-btn {
       background: var(--bg-card);
@@ -384,7 +388,45 @@
       text-align: center;
       font-size: 12.5px;
       color: var(--hunter-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
     }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+    .footer-links a {
+      color: var(--hunter);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .footer-links a:hover { text-decoration: underline; }
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(27, 67, 50, 0.45);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 70;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: var(--bg-ivory);
+      color: var(--hunter);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      max-width: 520px;
+      width: 100%;
+      padding: 24px;
+      box-shadow: var(--shadow-soft);
+    }
+    .modal-card h3 { font-family: 'Fraunces', serif; font-size: 22px; margin-bottom: 10px; }
+    .modal-card p { font-size: 14px; color: var(--hunter-muted); margin-bottom: 18px; }
   </style>
 </head>
 <body>
@@ -454,8 +496,21 @@
     </section>
   </main>
   <footer>
-    <strong>Our Dog</strong> • Curated Top 10 Dog Goods • Sister Store: <a href="https://ourcat.com" style="color:var(--hunter); font-weight:600;">OurCat.com</a>
+    <div><strong>Our Dog</strong> • Curated Top 10 Dog Goods • Sister Store: <a href="https://ourcat.com" style="color:var(--hunter); font-weight:600;">OurCat.com</a></div>
+    <div class="footer-links">
+      <a href="#terms" onclick="openLegal('terms', event)">Terms</a>
+      <a href="#conditions" onclick="openLegal('conditions', event)">Conditions</a>
+      <a href="#privacy" onclick="openLegal('privacy', event)">Privacy</a>
+    </div>
+    <div>© 2027 OurDog. All rights reserved.</div>
   </footer>
+  <div class="modal-backdrop" id="legalBackdrop" onclick="closeLegalOnBackdrop(event)">
+    <div class="modal-card">
+      <h3 id="legalTitle">Terms</h3>
+      <p id="legalBody"></p>
+      <button class="btn-primary" onclick="closeLegal()">Close</button>
+    </div>
+  </div>
   <!-- Shopping Bag Drawer -->
   <div class="drawer-backdrop" id="cartBackdrop" onclick="closeCartOnBackdrop(event)">
     <div class="drawer">
@@ -486,6 +541,20 @@
       { id: 7, brand: 'PurePaw Balm', name: 'Beeswax & Shea Nose + Paw Salve', price: 22, badge: 'Slot 05', tag: '', icon: '🌿' },
       { id: 8, brand: 'RealBowl.com', name: 'Silicone Anti-Slip Floor Mat', price: 32, badge: 'Anchor Partner', tag: '', icon: '🟩' }
     ];
+    const LEGAL = {
+      terms: {
+        title: 'Terms',
+        body: 'By using OurDog.com, you agree to use this storefront for lawful personal or wholesale inquiries. Product availability, pricing, and brand roster slots may change without notice.'
+      },
+      conditions: {
+        title: 'Conditions',
+        body: 'Orders of $75 or more qualify for free standard shipping where available. Brand submissions are reviewed at OurDog’s discretion and do not guarantee roster placement.'
+      },
+      privacy: {
+        title: 'Privacy',
+        body: 'We collect only the information you voluntarily submit (such as wholesale inquiries) and shopping bag state required to operate the site. We do not sell personal data to third parties.'
+      }
+    };
     let cart = [];
 
     function renderProducts(filter = 'all') {
@@ -568,6 +637,22 @@
 
     function closeCartOnBackdrop(e) {
       if (e.target.id === 'cartBackdrop') toggleCart();
+    }
+
+    function openLegal(key, e) {
+      if (e) e.preventDefault();
+      const entry = LEGAL[key] || LEGAL.terms;
+      document.getElementById('legalTitle').textContent = entry.title;
+      document.getElementById('legalBody').textContent = entry.body;
+      document.getElementById('legalBackdrop').classList.add('open');
+    }
+
+    function closeLegal() {
+      document.getElementById('legalBackdrop').classList.remove('open');
+    }
+
+    function closeLegalOnBackdrop(e) {
+      if (e.target.id === 'legalBackdrop') closeLegal();
     }
 
     function submitPartner(e) {
