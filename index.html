@@ -9,17 +9,17 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-ivory: #FAF8F5;
+      --bg-middleton: #F3D2D3;
+      --bg-middleton-deep: #E5B9BC;
       --bg-card: #FFFFFF;
-      --bg-sage-tint: #EFF6F1;
-      --hunter: #1B4332;
-      --hunter-mid: #2D6A4F;
-      --hunter-muted: #4A6B5D;
-      --sage-accent: #74C69D;
-      --gold: #C59B27;
-      --cherry: #C81D25;
-      --border-soft: #E5E0D8;
-      --shadow-soft: 0 10px 30px rgba(27, 67, 50, 0.06);
+      --bg-baby-tint: #EBF4FA;
+      --baby-blue: #7FB3D5;
+      --baby-blue-dark: #4A89B8;
+      --ink-navy: #1F3647;
+      --ink-muted: #476275;
+      --rose-accent: #C97A82;
+      --border-soft: #DFBFC2;
+      --shadow-soft: 0 10px 30px rgba(31, 54, 71, 0.08);
       --radius-lg: 18px;
       --radius-md: 12px;
       --radius-pill: 999px;
@@ -27,15 +27,15 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--bg-ivory);
-      color: var(--hunter);
+      background-color: var(--bg-middleton);
+      color: var(--ink-navy);
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
     }
     /* Top Announcement & Sister Brand Switcher */
     .top-bar {
-      background-color: var(--hunter);
-      color: var(--bg-ivory);
+      background-color: var(--baby-blue-dark);
+      color: #FFFFFF;
       font-size: 12px;
       padding: 8px 16px;
       display: flex;
@@ -46,7 +46,7 @@
     .top-bar span { letter-spacing: 0.04em; font-weight: 500; }
     .sister-switch {
       display: inline-flex;
-      background: rgba(250, 248, 245, 0.12);
+      background: rgba(255, 255, 255, 0.18);
       border-radius: var(--radius-pill);
       padding: 2px;
       font-size: 11px;
@@ -55,17 +55,17 @@
       text-decoration: none;
       padding: 3px 10px;
       border-radius: var(--radius-pill);
-      color: var(--bg-ivory);
+      color: #FFFFFF;
       font-weight: 600;
       transition: 0.2s;
     }
-    .sister-switch a.active { background: var(--bg-ivory); color: var(--hunter); }
+    .sister-switch a.active { background: var(--bg-middleton); color: var(--ink-navy); }
     /* Header */
     header {
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(250, 248, 245, 0.94);
+      background: rgba(243, 210, 211, 0.94);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border-soft);
       padding: 12px 18px;
@@ -82,7 +82,7 @@
       flex-direction: column;
       align-items: center;
       text-decoration: none;
-      color: var(--hunter);
+      color: var(--ink-navy);
       margin: 0 auto;
       background: transparent;
     }
@@ -99,7 +99,7 @@
     .icon-btn {
       background: var(--bg-card);
       border: 1px solid var(--border-soft);
-      color: var(--hunter);
+      color: var(--ink-navy);
       border-radius: var(--radius-pill);
       padding: 8px 13px;
       font-size: 13px;
@@ -110,9 +110,9 @@
       gap: 6px;
       transition: 0.2s;
     }
-    .icon-btn:hover { border-color: var(--hunter); }
+    .icon-btn:hover { border-color: var(--baby-blue-dark); }
     .cart-badge {
-      background: var(--cherry);
+      background: var(--baby-blue-dark);
       color: #FFFFFF;
       font-size: 11px;
       font-weight: 700;
@@ -140,8 +140,8 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: var(--bg-sage-tint);
-      color: var(--hunter);
+      background: var(--bg-baby-tint);
+      color: var(--ink-navy);
       font-size: 11px;
       font-weight: 700;
       letter-spacing: 0.08em;
@@ -150,21 +150,21 @@
       border-radius: var(--radius-pill);
       margin-bottom: 14px;
     }
-    .eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--cherry); }
+    .eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--baby-blue-dark); }
     .hero h1 {
       font-family: 'Fraunces', Georgia, serif;
       font-size: 30px;
       line-height: 1.15;
       font-weight: 600;
       margin-bottom: 12px;
-      color: var(--hunter);
+      color: var(--ink-navy);
     }
     @media (min-width: 768px) { .hero h1 { font-size: 40px; } }
-    .hero p { color: var(--hunter-muted); font-size: 15px; margin-bottom: 20px; max-width: 520px; }
+    .hero p { color: var(--ink-muted); font-size: 15px; margin-bottom: 20px; max-width: 520px; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
     .btn-primary {
-      background: var(--hunter);
-      color: var(--bg-ivory);
+      background: var(--baby-blue-dark);
+      color: #FFFFFF;
       border: none;
       padding: 13px 22px;
       border-radius: var(--radius-pill);
@@ -173,11 +173,11 @@
       cursor: pointer;
       transition: 0.2s;
     }
-    .btn-primary:hover { background: var(--hunter-mid); }
+    .btn-primary:hover { background: var(--ink-navy); }
     .btn-outline {
       background: transparent;
-      color: var(--hunter);
-      border: 1.5px solid var(--hunter);
+      color: var(--ink-navy);
+      border: 1.5px solid var(--baby-blue-dark);
       padding: 12px 20px;
       border-radius: var(--radius-pill);
       font-weight: 600;
@@ -186,8 +186,8 @@
     }
     /* Anchor Spotlight Card */
     .spotlight-card {
-      background: var(--bg-sage-tint);
-      border: 1px solid #D3E4D9;
+      background: var(--bg-baby-tint);
+      border: 1px solid #C6DFEE;
       border-radius: var(--radius-md);
       padding: 20px;
     }
@@ -196,11 +196,11 @@
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: var(--cherry);
+      color: var(--baby-blue-dark);
       margin-bottom: 6px;
     }
     .spotlight-card h3 { font-family: 'Fraunces', serif; font-size: 21px; margin-bottom: 6px; }
-    .spotlight-card p { font-size: 13.5px; color: var(--hunter-muted); margin-bottom: 14px; }
+    .spotlight-card p { font-size: 13.5px; color: var(--ink-muted); margin-bottom: 14px; }
     /* 10-Brand Roster Bar */
     .section-head {
       display: flex;
@@ -226,14 +226,14 @@
       border-radius: var(--radius-pill);
       border: 1px solid var(--border-soft);
       background: var(--bg-card);
-      color: var(--hunter);
+      color: var(--ink-navy);
       font-size: 13px;
       font-weight: 600;
       cursor: pointer;
       transition: 0.2s;
     }
-    .brand-pill.active { background: var(--hunter); color: var(--bg-ivory); border-color: var(--hunter); }
-    .brand-pill.open-slot { border-style: dashed; color: var(--hunter-muted); background: transparent; }
+    .brand-pill.active { background: var(--baby-blue-dark); color: #FFFFFF; border-color: var(--baby-blue-dark); }
+    .brand-pill.open-slot { border-style: dashed; color: var(--ink-muted); background: transparent; }
     /* Product Grid */
     .product-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
     @media (min-width: 768px) { .product-grid { grid-template-columns: repeat(4, 1fr); gap: 20px; } }
@@ -249,7 +249,7 @@
     .product-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-soft); }
     .product-visual {
       aspect-ratio: 1 / 1;
-      background: var(--bg-sage-tint);
+      background: var(--bg-baby-tint);
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -263,7 +263,7 @@
       top: 10px;
       left: 10px;
       background: var(--bg-card);
-      color: var(--hunter);
+      color: var(--ink-navy);
       font-size: 10px;
       font-weight: 700;
       padding: 4px 8px;
@@ -274,8 +274,8 @@
       position: absolute;
       top: 10px;
       right: 10px;
-      background: var(--cherry);
-      color: #FFFFFF;
+      background: var(--baby-blue);
+      color: var(--ink-navy);
       font-size: 10px;
       font-weight: 700;
       padding: 4px 8px;
@@ -287,10 +287,10 @@
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      color: var(--hunter-mid);
+      color: var(--baby-blue-dark);
       margin-bottom: 3px;
     }
-    .product-title { font-size: 14.5px; font-weight: 600; margin-bottom: 6px; color: var(--hunter); }
+    .product-title { font-size: 14.5px; font-weight: 600; margin-bottom: 6px; color: var(--ink-navy); }
     .product-meta {
       margin-top: auto;
       display: flex;
@@ -300,8 +300,8 @@
     }
     .price { font-weight: 700; font-size: 15px; }
     .add-btn {
-      background: var(--hunter);
-      color: var(--bg-ivory);
+      background: var(--baby-blue-dark);
+      color: #FFFFFF;
       border: none;
       padding: 7px 13px;
       border-radius: var(--radius-pill);
@@ -309,12 +309,12 @@
       font-weight: 600;
       cursor: pointer;
     }
-    .add-btn:hover { background: var(--cherry); }
+    .add-btn:hover { background: var(--ink-navy); }
     /* Brand Application Section */
     .apply-box {
       margin-top: 40px;
-      background: var(--hunter);
-      color: var(--bg-ivory);
+      background: var(--baby-blue-dark);
+      color: #FFFFFF;
       border-radius: var(--radius-lg);
       padding: 28px 22px;
       display: grid;
@@ -322,20 +322,20 @@
     }
     @media (min-width: 768px) { .apply-box { grid-template-columns: 1.2fr 1fr; padding: 36px; align-items: center; } }
     .apply-box h3 { font-family: 'Fraunces', serif; font-size: 24px; margin-bottom: 8px; }
-    .apply-box p { color: #D8E6DF; font-size: 14px; }
+    .apply-box p { color: var(--bg-baby-tint); font-size: 14px; }
     .apply-form { display: flex; flex-direction: column; gap: 10px; }
     .apply-form input {
       padding: 12px 14px;
       border-radius: var(--radius-md);
-      border: 1px solid rgba(250, 248, 245, 0.25);
-      background: rgba(250, 248, 245, 0.1);
-      color: var(--bg-ivory);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
       font-size: 14px;
     }
-    .apply-form input::placeholder { color: #B8CFC3; }
+    .apply-form input::placeholder { color: var(--bg-baby-tint); }
     .btn-ivory {
-      background: var(--bg-ivory);
-      color: var(--hunter);
+      background: var(--bg-middleton);
+      color: var(--ink-navy);
       border: none;
       padding: 13px 18px;
       border-radius: var(--radius-pill);
@@ -347,7 +347,7 @@
     .drawer-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(27, 67, 50, 0.35);
+      background: rgba(31, 54, 71, 0.38);
       display: none;
       z-index: 60;
     }
@@ -359,11 +359,11 @@
       width: 100%;
       max-width: 380px;
       height: 100%;
-      background: var(--bg-ivory);
+      background: var(--bg-middleton);
       padding: 22px;
       display: flex;
       flex-direction: column;
-      box-shadow: -10px 0 30px rgba(27, 67, 50, 0.12);
+      box-shadow: -10px 0 30px rgba(31, 54, 71, 0.14);
     }
     .drawer-head {
       display: flex;
@@ -387,10 +387,11 @@
       padding: 28px 16px;
       text-align: center;
       font-size: 12.5px;
-      color: var(--hunter-muted);
+      color: var(--ink-muted);
       display: flex;
       flex-direction: column;
       gap: 8px;
+      background: var(--bg-middleton-deep);
     }
     .footer-links {
       display: flex;
@@ -399,7 +400,7 @@
       gap: 14px;
     }
     .footer-links a {
-      color: var(--hunter);
+      color: var(--ink-navy);
       text-decoration: none;
       font-weight: 600;
     }
@@ -407,7 +408,7 @@
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(27, 67, 50, 0.45);
+      background: rgba(31, 54, 71, 0.45);
       display: none;
       align-items: center;
       justify-content: center;
@@ -416,8 +417,8 @@
     }
     .modal-backdrop.open { display: flex; }
     .modal-card {
-      background: var(--bg-ivory);
-      color: var(--hunter);
+      background: var(--bg-middleton);
+      color: var(--ink-navy);
       border: 1px solid var(--border-soft);
       border-radius: var(--radius-lg);
       max-width: 520px;
@@ -426,7 +427,7 @@
       box-shadow: var(--shadow-soft);
     }
     .modal-card h3 { font-family: 'Fraunces', serif; font-size: 22px; margin-bottom: 10px; }
-    .modal-card p { font-size: 14px; color: var(--hunter-muted); margin-bottom: 18px; }
+    .modal-card p { font-size: 14px; color: var(--ink-muted); margin-bottom: 18px; }
   </style>
 </head>
 <body>
@@ -470,7 +471,7 @@
       <div>
         <h2>The 10-Brand Roster (5 Active • 5 Open Slots)</h2>
       </div>
-      <span style="font-size:13px; color:var(--hunter-muted);">Tap a partner to filter</span>
+      <span style="font-size:13px; color:var(--ink-muted);">Tap a partner to filter</span>
     </div>
     <div class="roster-pill-row" id="brandFilters">
       <button class="brand-pill active" onclick="filterBrand('all', this)">All Brands (5)</button>
@@ -484,7 +485,7 @@
     <section class="product-grid" id="productGrid"></section>
     <section class="apply-box" id="partnerForm">
       <div>
-        <div style="font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--sage-accent); font-weight:700; margin-bottom:6px;">Wholesale & Brand Partnerships</div>
+        <div style="font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--bg-middleton); font-weight:700; margin-bottom:6px;">Wholesale & Brand Partnerships</div>
         <h3>5 of 10 Brand Slots Remain Open</h3>
         <p>We partner with a maximum of 10 category-leading dog brands at any time. Submit your brand to be considered for one of our remaining five spots.</p>
       </div>
@@ -496,7 +497,7 @@
     </section>
   </main>
   <footer>
-    <div><strong>Our Dog</strong> • Curated Top 10 Dog Goods • Sister Store: <a href="https://ourcat.com" style="color:var(--hunter); font-weight:600;">OurCat.com</a></div>
+    <div><strong>Our Dog</strong> • Curated Top 10 Dog Goods • Sister Store: <a href="https://ourcat.com" style="color:var(--ink-navy); font-weight:600;">OurCat.com</a></div>
     <div class="footer-links">
       <a href="#terms" onclick="openLegal('terms', event)">Terms</a>
       <a href="#conditions" onclick="openLegal('conditions', event)">Conditions</a>
@@ -519,7 +520,7 @@
         <button class="icon-btn" onclick="toggleCart()">Close</button>
       </div>
       <div class="cart-items" id="cartItemsList">
-        <p style="color:var(--hunter-muted); font-size:14px;">Your bag is currently empty.</p>
+        <p style="color:var(--ink-muted); font-size:14px;">Your bag is currently empty.</p>
       </div>
       <div class="drawer-foot">
         <div style="display:flex; justify-content:space-between; font-weight:700; margin-bottom:12px;">
@@ -537,9 +538,9 @@
       { id: 3, brand: 'RealBowl.com', name: 'Double-Wall Travel Water Vessel', price: 42, badge: 'Anchor Partner', tag: '', icon: '🥤' },
       { id: 4, brand: 'Heritage Lead', name: 'Bridle Leather & Solid Brass Leash', price: 68, badge: 'Slot 02', tag: '', icon: '🐕' },
       { id: 5, brand: 'Meadow Chew', name: 'Single-Ingredient Bison Marrow Chews', price: 28, badge: 'Slot 03', tag: 'Organic', icon: '🦴' },
-      { id: 6, brand: 'Alpine Coat', name: 'Waxed Cotton Field Coat (Hunter)', price: 95, badge: 'Slot 04', tag: 'Limited', icon: '🧥' },
+      { id: 6, brand: 'Alpine Coat', name: 'Waxed Cotton Field Coat (Baby Blue)', price: 95, badge: 'Slot 04', tag: 'Limited', icon: '🧥' },
       { id: 7, brand: 'PurePaw Balm', name: 'Beeswax & Shea Nose + Paw Salve', price: 22, badge: 'Slot 05', tag: '', icon: '🌿' },
-      { id: 8, brand: 'RealBowl.com', name: 'Silicone Anti-Slip Floor Mat', price: 32, badge: 'Anchor Partner', tag: '', icon: '🟩' }
+      { id: 8, brand: 'RealBowl.com', name: 'Silicone Anti-Slip Floor Mat', price: 32, badge: 'Anchor Partner', tag: '', icon: '🟦' }
     ];
     const LEGAL = {
       terms: {
@@ -566,7 +567,7 @@
             <span class="badge-partner">${p.badge}</span>
             ${p.tag ? `<span class="badge-cherry">${p.tag}</span>` : ''}
             <div style="font-size:44px; margin-bottom:6px;">${p.icon}</div>
-            <span style="font-size:11px; color:var(--hunter-muted); font-weight:600;">${p.brand}</span>
+            <span style="font-size:11px; color:var(--ink-muted); font-weight:600;">${p.brand}</span>
           </div>
           <div class="product-body">
             <div class="product-brand">${p.brand}</div>
@@ -617,14 +618,14 @@
       document.getElementById('cartSubtotal').textContent = `$${subtotal.toFixed(2)}`;
       const list = document.getElementById('cartItemsList');
       if (!cart.length) {
-        list.innerHTML = `<p style="color:var(--hunter-muted); font-size:14px;">Your bag is currently empty.</p>`;
+        list.innerHTML = `<p style="color:var(--ink-muted); font-size:14px;">Your bag is currently empty.</p>`;
         return;
       }
       list.innerHTML = cart.map(item => `
         <div class="cart-item">
           <div>
             <strong>${item.name}</strong><br>
-            <span style="font-size:12px; color:var(--hunter-muted);">$${item.price.toFixed(2)} × ${item.qty}</span>
+            <span style="font-size:12px; color:var(--ink-muted);">$${item.price.toFixed(2)} × ${item.qty}</span>
           </div>
           <strong>$${(item.price * item.qty).toFixed(2)}</strong>
         </div>
