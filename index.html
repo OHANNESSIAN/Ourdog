@@ -25,6 +25,7 @@
       --radius-pill: 999px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg-middleton);
@@ -32,7 +33,6 @@
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
     }
-    /* Top Announcement & Sister Brand Switcher */
     .top-bar {
       background-color: var(--baby-blue-dark);
       color: #FFFFFF;
@@ -60,34 +60,34 @@
       transition: 0.2s;
     }
     .sister-switch a.active { background: var(--bg-middleton); color: var(--ink-navy); }
-    /* Header */
     header {
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(243, 210, 211, 0.94);
+      background: rgba(243, 210, 211, 0.95);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border-soft);
-      padding: 12px 18px;
+      padding: 10px 18px;
     }
     .header-inner {
       max-width: 1120px;
       margin: 0 auto;
-      display: flex;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
       align-items: center;
-      justify-content: space-between;
     }
+    .header-left { display: flex; align-items: center; gap: 8px; justify-self: start; }
+    .header-right { display: flex; align-items: center; gap: 10px; justify-self: end; }
     .brand-lockup {
       display: flex;
       flex-direction: column;
       align-items: center;
       text-decoration: none;
       color: var(--ink-navy);
-      margin: 0 auto;
       background: transparent;
     }
     .brand-logo-img {
-      height: 72px;
+      height: 68px;
       width: auto;
       display: block;
       object-fit: contain;
@@ -95,6 +95,26 @@
       filter: contrast(1.18) brightness(1.04);
       -webkit-mask-image: radial-gradient(ellipse 88% 84% at 50% 50%, #000 68%, rgba(0,0,0,0.4) 86%, transparent 100%);
       mask-image: radial-gradient(ellipse 88% 84% at 50% 50%, #000 68%, rgba(0,0,0,0.4) 86%, transparent 100%);
+    }
+    .hamburger-btn {
+      background: transparent;
+      border: none;
+      color: var(--ink-navy);
+      padding: 6px;
+      cursor: pointer;
+      display: inline-flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 38px;
+      height: 38px;
+    }
+    .hamburger-btn span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--ink-navy);
+      border-radius: 2px;
     }
     .icon-btn {
       background: var(--bg-card);
@@ -119,9 +139,86 @@
       padding: 1px 6px;
       border-radius: var(--radius-pill);
     }
-    /* Container */
+    /* Full-screen Menu Overlay (Stallion Registry layout) */
+    .nav-overlay {
+      position: fixed;
+      inset: 0;
+      background: var(--bg-middleton);
+      z-index: 80;
+      display: none;
+      flex-direction: column;
+      padding: 24px 22px 36px;
+      overflow-y: auto;
+    }
+    .nav-overlay.open { display: flex; }
+    .nav-overlay-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .nav-overlay-title {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-navy);
+    }
+    .nav-close-btn {
+      background: transparent;
+      border: none;
+      color: var(--ink-navy);
+      font-size: 26px;
+      line-height: 1;
+      cursor: pointer;
+      padding: 4px 8px;
+    }
+    .nav-list { list-style: none; margin: 10px 0 24px; }
+    .nav-item { border-bottom: 1px solid rgba(31, 54, 71, 0.1); }
+    .nav-trigger {
+      width: 100%;
+      background: transparent;
+      border: none;
+      color: var(--ink-navy);
+      padding: 18px 2px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    .nav-sub {
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      padding: 0 4px 16px;
+    }
+    .nav-sub.open { display: flex; }
+    .nav-sub a {
+      color: var(--ink-muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .nav-sub a:hover { color: var(--ink-navy); }
+    .nav-meta-links {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-soft);
+    }
+    .nav-meta-links a {
+      color: var(--ink-navy);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+    }
     .container { max-width: 1120px; margin: 0 auto; padding: 20px 16px 64px; }
-    /* Hero Banner */
     .hero {
       background: var(--bg-card);
       border: 1px solid var(--border-soft);
@@ -184,7 +281,6 @@
       font-size: 14px;
       cursor: pointer;
     }
-    /* Anchor Spotlight Card */
     .spotlight-card {
       background: var(--bg-baby-tint);
       border: 1px solid #C6DFEE;
@@ -201,7 +297,6 @@
     }
     .spotlight-card h3 { font-family: 'Fraunces', serif; font-size: 21px; margin-bottom: 6px; }
     .spotlight-card p { font-size: 13.5px; color: var(--ink-muted); margin-bottom: 14px; }
-    /* 10-Brand Roster Bar */
     .section-head {
       display: flex;
       justify-content: space-between;
@@ -234,7 +329,6 @@
     }
     .brand-pill.active { background: var(--baby-blue-dark); color: #FFFFFF; border-color: var(--baby-blue-dark); }
     .brand-pill.open-slot { border-style: dashed; color: var(--ink-muted); background: transparent; }
-    /* Product Grid */
     .product-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
     @media (min-width: 768px) { .product-grid { grid-template-columns: repeat(4, 1fr); gap: 20px; } }
     .product-card {
@@ -310,9 +404,18 @@
       cursor: pointer;
     }
     .add-btn:hover { background: var(--ink-navy); }
-    /* Brand Application Section */
+    .info-card {
+      margin-top: 28px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-soft);
+    }
+    .info-card h3 { font-family: 'Fraunces', serif; font-size: 22px; margin-bottom: 8px; }
+    .info-card p { color: var(--ink-muted); font-size: 14px; }
     .apply-box {
-      margin-top: 40px;
+      margin-top: 28px;
       background: var(--baby-blue-dark);
       color: #FFFFFF;
       border-radius: var(--radius-lg);
@@ -333,6 +436,7 @@
       font-size: 14px;
     }
     .apply-form input::placeholder { color: var(--bg-baby-tint); }
+    .form-note { font-size: 12px; color: var(--bg-baby-tint); min-height: 18px; }
     .btn-ivory {
       background: var(--bg-middleton);
       color: var(--ink-navy);
@@ -343,7 +447,6 @@
       font-size: 14px;
       cursor: pointer;
     }
-    /* Slide-out Cart Drawer */
     .drawer-backdrop {
       position: fixed;
       inset: 0;
@@ -413,7 +516,7 @@
       align-items: center;
       justify-content: center;
       padding: 16px;
-      z-index: 70;
+      z-index: 90;
     }
     .modal-backdrop.open { display: flex; }
     .modal-card {
@@ -440,15 +543,78 @@
   </div>
   <header id="top">
     <div class="header-inner">
-      <button class="icon-btn" onclick="scrollToBrands()">10 Brands</button>
+      <div class="header-left">
+        <button class="icon-btn" onclick="toggleCart()">
+          Bag <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </div>
       <a href="#top" class="brand-lockup" aria-label="OurDog Home">
         <img src="./logoourdog.png.jpg" alt="Our Dog" class="brand-logo-img" />
       </a>
-      <button class="icon-btn" onclick="toggleCart()">
-        Bag <span class="cart-badge" id="cartCount">0</span>
-      </button>
+      <div class="header-right">
+        <button class="hamburger-btn" onclick="toggleMenu()" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
+
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true">
+    <div class="nav-overlay-head">
+      <span class="nav-overlay-title">Menu</span>
+      <button class="nav-close-btn" onclick="toggleMenu()" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="nav-list">
+      <li class="nav-item">
+        <button class="nav-trigger" onclick="toggleSub(this)">Home <span>+</span></button>
+        <div class="nav-sub">
+          <a href="#top" onclick="closeMenu()">Storefront Top</a>
+          <a href="https://ourcat.com" onclick="closeMenu()">Sister Store — OurCat.com</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <button class="nav-trigger" onclick="toggleSub(this)">Brands <span>+</span></button>
+        <div class="nav-sub">
+          <a href="#brandsSection" onclick="closeMenu()">All Curated Brands</a>
+          <a href="#brandsSection" onclick="filterBrand('RealBowl.com'); closeMenu();">RealBowl.com</a>
+          <a href="#brandsSection" onclick="filterBrand('Heritage Lead'); closeMenu();">Heritage Lead</a>
+          <a href="#brandsSection" onclick="filterBrand('Meadow Chew'); closeMenu();">Meadow Chew</a>
+          <a href="#brandsSection" onclick="filterBrand('Alpine Coat'); closeMenu();">Alpine Coat</a>
+          <a href="#brandsSection" onclick="filterBrand('PurePaw Balm'); closeMenu();">PurePaw Balm</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <button class="nav-trigger" onclick="toggleSub(this)">Roster <span>+</span></button>
+        <div class="nav-sub">
+          <a href="#brandsSection" onclick="closeMenu()">5 Active • 5 Open Slots</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <button class="nav-trigger" onclick="toggleSub(this)">Partners <span>+</span></button>
+        <div class="nav-sub">
+          <a href="#partnerForm" onclick="closeMenu()">Apply for Brand Review</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <button class="nav-trigger" onclick="toggleSub(this)">About <span>+</span></button>
+        <div class="nav-sub">
+          <a href="#about" onclick="closeMenu()">About OurDog</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <button class="nav-trigger" onclick="toggleSub(this)">Contact <span>+</span></button>
+        <div class="nav-sub">
+          <a href="#contact" onclick="closeMenu()">hello@ourdog.com</a>
+        </div>
+      </li>
+    </ul>
+    <div class="nav-meta-links">
+      <a href="#terms" onclick="closeMenu(); openLegal('terms', event);">Terms</a>
+      <a href="#conditions" onclick="closeMenu(); openLegal('conditions', event);">Conditions</a>
+      <a href="#privacy" onclick="closeMenu(); openLegal('privacy', event);">Privacy</a>
+    </div>
+  </div>
+
   <main class="container">
     <section class="hero">
       <div>
@@ -493,7 +659,16 @@
         <input type="text" id="brandNameInput" placeholder="Brand Name & Website" required />
         <input type="email" id="brandEmailInput" placeholder="Founder / Wholesale Email" required />
         <button type="submit" class="btn-ivory" id="partnerSubmitBtn">Request Brand Review</button>
+        <div class="form-note" id="partnerNote"></div>
       </form>
+    </section>
+    <section class="info-card" id="about">
+      <h3>About OurDog</h3>
+      <p>OurDog is a tightly edited storefront capped at ten dog brands per category cycle—built to spotlight durable gear, clean nutrition, and standout partners without marketplace noise.</p>
+    </section>
+    <section class="info-card" id="contact">
+      <h3>Contact</h3>
+      <p>For wholesale applications, press, or order questions, submit the partnership form above or write to <strong>hello@ourdog.com</strong>.</p>
     </section>
   </main>
   <footer>
@@ -512,7 +687,6 @@
       <button class="btn-primary" onclick="closeLegal()">Close</button>
     </div>
   </div>
-  <!-- Shopping Bag Drawer -->
   <div class="drawer-backdrop" id="cartBackdrop" onclick="closeCartOnBackdrop(event)">
     <div class="drawer">
       <div class="drawer-head">
@@ -532,6 +706,8 @@
     </div>
   </div>
   <script>
+    const FORM_ENDPOINT = '';
+
     const PRODUCTS = [
       { id: 1, brand: 'RealBowl.com', name: 'Weighted Deep-Dish Bowl (Large)', price: 54, badge: 'Anchor Partner', tag: 'Best Seller', icon: '🥣' },
       { id: 2, brand: 'RealBowl.com', name: 'Slow-Feed Ridge Insert Bowl', price: 48, badge: 'Anchor Partner', tag: 'Vet Pick', icon: '🍲' },
@@ -557,6 +733,25 @@
       }
     };
     let cart = [];
+
+    function toggleMenu() {
+      const overlay = document.getElementById('navOverlay');
+      const isOpen = overlay.classList.toggle('open');
+      overlay.setAttribute('aria-hidden', String(!isOpen));
+    }
+
+    function closeMenu() {
+      const overlay = document.getElementById('navOverlay');
+      overlay.classList.remove('open');
+      overlay.setAttribute('aria-hidden', 'true');
+    }
+
+    function toggleSub(btn) {
+      const sub = btn.nextElementSibling;
+      const sign = btn.querySelector('span');
+      const open = sub.classList.toggle('open');
+      if (sign) sign.textContent = open ? '−' : '+';
+    }
 
     function renderProducts(filter = 'all') {
       const grid = document.getElementById('productGrid');
@@ -592,10 +787,6 @@
         );
         if (matching) matching.classList.add('active');
       }
-      document.getElementById('brandsSection').scrollIntoView({ behavior: 'smooth' });
-    }
-
-    function scrollToBrands() {
       document.getElementById('brandsSection').scrollIntoView({ behavior: 'smooth' });
     }
 
@@ -656,12 +847,39 @@
       if (e.target.id === 'legalBackdrop') closeLegal();
     }
 
-    function submitPartner(e) {
+    async function submitPartner(e) {
       e.preventDefault();
       const btn = document.getElementById('partnerSubmitBtn');
-      btn.textContent = 'Application Received';
+      const note = document.getElementById('partnerNote');
+      const payload = {
+        brand: document.getElementById('brandNameInput').value.trim(),
+        email: document.getElementById('brandEmailInput').value.trim()
+      };
+
+      if (!FORM_ENDPOINT) {
+        btn.textContent = 'Application Received';
+        note.textContent = 'Preview mode only: add FORM_ENDPOINT to save submissions.';
+        e.target.reset();
+        return;
+      }
+
       btn.disabled = true;
-      e.target.reset();
+      btn.textContent = 'Sending...';
+      try {
+        const res = await fetch(FORM_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (!res.ok) throw new Error('Request failed');
+        btn.textContent = 'Application Received';
+        note.textContent = 'Submitted.';
+        e.target.reset();
+      } catch (err) {
+        btn.disabled = false;
+        btn.textContent = 'Request Brand Review';
+        note.textContent = 'Could not send—check your form endpoint.';
+      }
     }
 
     renderProducts();
