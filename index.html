@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OurDog — European Dog Brand Representation for U.S. Retail</title>
+  <title>OurDog — European Dog Brand Ambassadors for North America</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -74,7 +74,14 @@
       grid-template-columns: 1fr auto 1fr;
       align-items: center;
     }
-    .header-left { justify-self: start; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-muted); }
+    .header-left {
+      justify-self: start;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
     .header-right { justify-self: end; }
     .brand-lockup { display: flex; align-items: center; justify-content: center; background: transparent; }
     .brand-logo-img {
@@ -183,7 +190,7 @@
     .eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--baby-blue-dark); }
     .hero h1 { font-family: 'Fraunces', Georgia, serif; font-size: 30px; line-height: 1.15; font-weight: 600; margin-bottom: 12px; }
     @media (min-width: 768px) { .hero h1 { font-size: 40px; } }
-    .hero p { color: var(--ink-muted); font-size: 15px; margin-bottom: 20px; max-width: 540px; }
+    .hero p { color: var(--ink-muted); font-size: 15px; margin-bottom: 20px; max-width: 560px; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
     .btn-primary {
       background: var(--baby-blue-dark);
@@ -209,6 +216,10 @@
       font-weight: 600;
       font-size: 14px;
       cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
     }
     .mission-card {
       background: var(--bg-baby-tint);
@@ -292,7 +303,7 @@
       padding: 24px;
       box-shadow: var(--shadow-soft);
     }
-    .info-card h3 { font-family: 'Fraunces', serif; font-size: 22px; margin-bottom: 8px; }
+    .info-card h3 { font-family: 'Fraunces', serif; font-size: 22px; margin-bottom: 10px; }
     .info-card p { color: var(--ink-muted); font-size: 14px; }
 
     .apply-box {
@@ -372,7 +383,7 @@
 </head>
 <body>
   <div class="top-bar">
-    <span>EUROPEAN BRAND AMBASSADORS • U.S. RETAIL ALIGNMENT ONLY</span>
+    <span>EUROPEAN BRAND AMBASSADORS • U.S. &amp; CANADA RETAIL ALIGNMENT</span>
     <div class="sister-switch">
       <a href="#top" class="active">OurDog</a>
       <a href="https://ourcat.com" title="Sister Division">OurCat</a>
@@ -380,7 +391,7 @@
   </div>
   <header id="top">
     <div class="header-inner">
-      <div class="header-left">Trade Dossier</div>
+      <div class="header-left">Ambassador Dossier</div>
       <a href="#top" class="brand-lockup" aria-label="OurDog Home">
         <img src="./logoourdog.png.jpg" alt="Our Dog" class="brand-logo-img" />
       </a>
@@ -431,13 +442,13 @@
       <li class="nav-item">
         <button class="nav-trigger" onclick="toggleSub(this)">About <span>+</span></button>
         <div class="nav-sub">
-          <a href="#about" onclick="closeMenu()">Our Ambassador Mandate</a>
+          <a href="#about" onclick="closeMenu()">60+ Years Combined Leadership</a>
         </div>
       </li>
       <li class="nav-item">
         <button class="nav-trigger" onclick="toggleSub(this)">Contact <span>+</span></button>
         <div class="nav-sub">
-          <a href="#contact" onclick="closeMenu()">Trade & Buyer Desk</a>
+          <a href="#contact" onclick="closeMenu()">Executive &amp; Buyer Desk</a>
         </div>
       </li>
     </ul>
@@ -451,22 +462,22 @@
   <main class="container">
     <section class="hero">
       <div>
-        <div class="eyebrow"><span class="eyebrow-dot"></span> European-to-U.S. Brand Ambassadors</div>
-        <h1>Introducing Europe’s standout dog brands to America.</h1>
-        <p>OurDog is not a checkout store and does not sell or ship products directly. We act as a curated business card and brand ambassador—aligning European dog manufacturers not yet sold in the United States with major American retail buyers.</p>
+        <div class="eyebrow"><span class="eyebrow-dot"></span> European-to-North America Alignment</div>
+        <h1>Scouring Europe’s finest dog houses for North American retail.</h1>
+        <p>We scour Europe’s premier dog houses to identify exceptional, proven brands not yet on North American shelves—acting as the executive bridge between European manufacturers and major retail buyers across the United States and Canada. With zero direct sales, fulfillment, or marketplace clutter, our mandate is simple: introduce category-defining European craftsmanship to American corporations so dogs across the U.S. and Canada never miss the caliber of care available in Europe.</p>
         <div class="hero-actions">
           <a href="#brandsSection" class="btn-primary">View Represented Brands</a>
-          <a href="#introForm" class="btn-outline">Request Buyer Introduction</a>
+          <a href="#introForm" class="btn-outline">Request Executive Introduction</a>
         </div>
       </div>
       <div class="mission-card">
-        <div class="mission-tag">Mission Statement</div>
-        <h3>Zero Direct Sales. Pure Alignment.</h3>
-        <p>We bridge proven European craftsmanship with U.S. national and specialty retail chains through direct executive introductions.</p>
+        <div class="mission-tag">Ambassador Mandate</div>
+        <h3>Executive Bridge Only</h3>
+        <p>OurDog operates as a curated business card and trade introduction desk—never a checkout cart or fulfillment warehouse.</p>
         <ul class="mission-list">
-          <li>• European-origin canine brands only</li>
-          <li>• Pre-U.S. retail entry focus</li>
-          <li>• Direct buyer, merchandising &amp; licensing intros</li>
+          <li>• Proven European houses pre-U.S. entry</li>
+          <li>• Direct alignment with major retail buyers</li>
+          <li>• Built for U.S. &amp; Canadian standards</li>
         </ul>
       </div>
     </section>
@@ -492,26 +503,26 @@
     <section class="info-grid">
       <article class="info-card" id="about">
         <h3>About OurDog</h3>
-        <p>OurDog operates as an independent brand-ambassador desk rather than an e-commerce merchant. We identify established European dog houses with strong home-market demand and no existing U.S. retail footprint, then present them directly to American department stores, pet chains, and category buyers.</p>
+        <p>OurDog is led by two partners with more than 60 combined years in cross-border commerce, brand representation, and executive market entry. Over decades of bringing premier and luxury European goods into North America, we have built the relationships, credibility, and retail fluency required to turn European labels into recognized North American household names. Above all, this work is driven by a genuine love of animals—ensuring dogs in the United States and Canada have access to the same quality, standards, and availability that European dogs enjoy.</p>
       </article>
       <article class="info-card" id="contact">
-        <h3>Contact &amp; Buyer Desk</h3>
-        <p>Retail buyers, merchandising directors, and European founders can initiate introductions below or reach our desk at <strong>hello@ourdog.com</strong>. All commercial terms, distribution territories, and MOQs are negotiated directly between the brand and the retailer.</p>
+        <h3>Contact &amp; Executive Desk</h3>
+        <p>European corporate principals, merchandising directors, and U.S. &amp; Canadian retail buyers can initiate alignment discussions below or write directly to <strong>hello@ourdog.com</strong>. Commercial territories, wholesale structures, and distribution agreements are negotiated directly between the brand and the receiving retail organization.</p>
       </article>
     </section>
 
     <section class="apply-box" id="introForm">
       <div>
-        <div style="font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--bg-middleton); font-weight:700; margin-bottom:6px;">Retailer Introductions &amp; Brand Mandates</div>
-        <h3>Connect a Brand with U.S. Retailers</h3>
-        <p>Use this dossier desk to request a buyer line-sheet introduction for one of our represented European brands—or to propose an unrepresented European brand for U.S. alignment.</p>
+        <div style="font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--bg-middleton); font-weight:700; margin-bottom:6px;">Corporate Alignment &amp; Introductions</div>
+        <h3>Initiate a Brand or Buyer Introduction</h3>
+        <p>Request a dossier review for one of our represented European brands or submit a European dog house seeking structured entry into the United States and Canada.</p>
       </div>
       <form class="apply-form" onsubmit="submitInquiry(event)">
         <select id="roleSelect" required>
-          <option value="U.S. Retailer / Buyer Introduction">U.S. Retailer / Buyer Introduction</option>
-          <option value="European Brand Mandate Inquiry">European Brand Mandate Inquiry</option>
+          <option value="European Brand Seeking U.S./Canada Entry">European Brand Seeking U.S./Canada Entry</option>
+          <option value="U.S. / Canadian Retail Buyer Introduction">U.S. / Canadian Retail Buyer Introduction</option>
         </select>
-        <input type="text" id="orgInput" placeholder="Company / Retailer Name &amp; Website" required />
+        <input type="text" id="orgInput" placeholder="Corporation / Retailer Name &amp; Website" required />
         <input type="email" id="emailInput" placeholder="Executive / Buyer Email" required />
         <button type="submit" class="btn-ivory" id="inquirySubmitBtn">Request Introduction</button>
         <div class="form-note" id="inquiryNote"></div>
@@ -520,7 +531,7 @@
   </main>
 
   <footer>
-    <div><strong>Our Dog</strong> • European Dog Brand Ambassadors for U.S. Retail • Sister Division: <a href="https://ourcat.com" style="color:var(--ink-navy); font-weight:600;">OurCat.com</a></div>
+    <div><strong>Our Dog</strong> • European Dog Brand Ambassadors for North America • Sister Division: <a href="https://ourcat.com" style="color:var(--ink-navy); font-weight:600;">OurCat.com</a></div>
     <div class="footer-links">
       <a href="#terms" onclick="openLegal('terms', event)">Terms</a>
       <a href="#conditions" onclick="openLegal('conditions', event)">Conditions</a>
@@ -544,35 +555,35 @@
       {
         name: 'RealBowl.com',
         origin: 'Northern Italy',
-        status: 'New to U.S. Retail',
+        status: 'North America Alignment',
         category: 'Feeding Systems',
-        summary: 'Architectural ceramic and weighted stainless feeding vessels built for European design studios—seeking U.S. specialty and department-store placement.'
+        summary: 'Architectural ceramic and weighted stainless feeding vessels engineered for European design studios—positioned for U.S. and Canadian specialty and department-store buyers.'
       },
       {
         name: 'Heritage Lead',
         origin: 'France',
-        status: 'Buyer Dossier Ready',
+        status: 'Dossier Active',
         category: 'Leads & Hardware',
-        summary: 'Saddlery-grade leather leads and solid brass fittings crafted in small European runs for retailers expanding premium hardgoods.'
+        summary: 'Saddlery-grade leather leads and solid brass fittings crafted in limited European runs for retailers expanding luxury canine hardgoods.'
       },
       {
         name: 'Meadow Chew',
         origin: 'Austria &amp; Alps',
-        status: 'U.S. Entry Open',
+        status: 'Buyer Review Ready',
         category: 'Functional Chews',
-        summary: 'Single-origin pasture chews with full traceability documentation prepared for American retail compliance review.'
+        summary: 'Single-origin pasture chews with full traceability documentation prepared for North American retail compliance and category teams.'
       },
       {
         name: 'Alpine Coat',
         origin: 'Switzerland',
         status: 'Seasonal Line-Sheet',
         category: 'Apparel &amp; Weatherwear',
-        summary: 'Technical outerwear engineered for alpine rain and wind, positioned for U.S. outdoor and lifestyle retail assortments.'
+        summary: 'Technical outerwear engineered for alpine rain and wind, structured for U.S. and Canadian outdoor and lifestyle assortments.'
       },
       {
         name: 'PurePaw Balm',
         origin: 'Denmark',
-        status: 'New to U.S. Retail',
+        status: 'North America Alignment',
         category: 'Topical Care',
         summary: 'Minimal-formula botanical paw and nose care packaged for clean-beauty and apothecary-led pet aisles.'
       }
@@ -581,11 +592,11 @@
     const LEGAL = {
       terms: {
         title: 'Terms',
-        body: 'OurDog.com is an informational brand-ambassador directory. No consumer sales, orders, or fulfillment take place on this website.'
+        body: 'OurDog.com is an executive brand-ambassador directory. No consumer sales, orders, pricing, or shipping take place on this website.'
       },
       conditions: {
         title: 'Conditions',
-        body: 'Brand profiles represent introduction mandates only. Wholesale pricing, exclusivity, supply agreements, and retail placement are governed solely by separate agreements between brands and buyers.'
+        body: 'Brand dossiers represent introduction and alignment mandates only. Commercial terms, exclusivity, supply agreements, and retail placement are governed solely by direct agreements between the brand and the receiving retailer.'
       },
       privacy: {
         title: 'Privacy',
@@ -624,7 +635,7 @@
           <h3>${b.name}</h3>
           <p>${b.summary}</p>
           <div class="brand-foot">
-            <span>Direct Retail Intro Only</span>
+            <span>Executive Intro Only</span>
             <button class="intro-link" onclick="prefillIntro('${b.name.replace(/'/g, "\\'")}')">Request Intro →</button>
           </div>
         </article>
@@ -649,7 +660,7 @@
       const org = document.getElementById('orgInput');
       const note = document.getElementById('inquiryNote');
       org.dataset.targetBrand = brandName;
-      note.textContent = `Selected dossier: ${brandName} (no direct purchase—buyer intro only).`;
+      note.textContent = `Selected dossier: ${brandName} (executive introduction only—no direct sales).`;
       document.getElementById('introForm').scrollIntoView({ behavior: 'smooth' });
     }
 
@@ -677,13 +688,13 @@
       const payload = {
         inquiryType: document.getElementById('roleSelect').value,
         targetBrand: orgInput.dataset.targetBrand || 'General Roster',
-        company: orgInput.value.trim(),
+        organization: orgInput.value.trim(),
         email: document.getElementById('emailInput').value.trim()
       };
 
       if (!FORM_ENDPOINT) {
         btn.textContent = 'Introduction Logged';
-        note.textContent = 'Preview mode: add FORM_ENDPOINT to deliver inquiries to your inbox/forms.';
+        note.textContent = 'Preview mode: add FORM_ENDPOINT to deliver inquiries to your inbox or forms.';
         orgInput.dataset.targetBrand = '';
         e.target.reset();
         return;
