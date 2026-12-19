@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OurDog — Curated Top 10 Goods for Dogs</title>
+  <title>OurDog — European Dog Brand Representation for U.S. Retail</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -17,7 +17,6 @@
       --baby-blue-dark: #4A89B8;
       --ink-navy: #1F3647;
       --ink-muted: #476275;
-      --rose-accent: #C97A82;
       --border-soft: #DFBFC2;
       --shadow-soft: 0 10px 30px rgba(31, 54, 71, 0.08);
       --radius-lg: 18px;
@@ -30,7 +29,7 @@
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg-middleton);
       color: var(--ink-navy);
-      line-height: 1.5;
+      line-height: 1.55;
       -webkit-font-smoothing: antialiased;
     }
     .top-bar {
@@ -43,7 +42,7 @@
       align-items: center;
       gap: 10px;
     }
-    .top-bar span { letter-spacing: 0.04em; font-weight: 500; }
+    .top-bar span { letter-spacing: 0.05em; font-weight: 600; }
     .sister-switch {
       display: inline-flex;
       background: rgba(255, 255, 255, 0.18);
@@ -57,7 +56,6 @@
       border-radius: var(--radius-pill);
       color: #FFFFFF;
       font-weight: 600;
-      transition: 0.2s;
     }
     .sister-switch a.active { background: var(--bg-middleton); color: var(--ink-navy); }
     header {
@@ -76,16 +74,9 @@
       grid-template-columns: 1fr auto 1fr;
       align-items: center;
     }
-    .header-left { display: flex; align-items: center; gap: 8px; justify-self: start; }
-    .header-right { display: flex; align-items: center; gap: 10px; justify-self: end; }
-    .brand-lockup {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-decoration: none;
-      color: var(--ink-navy);
-      background: transparent;
-    }
+    .header-left { justify-self: start; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-muted); }
+    .header-right { justify-self: end; }
+    .brand-lockup { display: flex; align-items: center; justify-content: center; background: transparent; }
     .brand-logo-img {
       height: 68px;
       width: auto;
@@ -116,30 +107,7 @@
       background: var(--ink-navy);
       border-radius: 2px;
     }
-    .icon-btn {
-      background: var(--bg-card);
-      border: 1px solid var(--border-soft);
-      color: var(--ink-navy);
-      border-radius: var(--radius-pill);
-      padding: 8px 13px;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: 0.2s;
-    }
-    .icon-btn:hover { border-color: var(--baby-blue-dark); }
-    .cart-badge {
-      background: var(--baby-blue-dark);
-      color: #FFFFFF;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 1px 6px;
-      border-radius: var(--radius-pill);
-    }
-    /* Full-screen Menu Overlay (Stallion Registry layout) */
+    /* Full-screen Menu Overlay */
     .nav-overlay {
       position: fixed;
       inset: 0;
@@ -158,22 +126,8 @@
       padding-bottom: 18px;
       border-bottom: 1px solid var(--border-soft);
     }
-    .nav-overlay-title {
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--ink-navy);
-    }
-    .nav-close-btn {
-      background: transparent;
-      border: none;
-      color: var(--ink-navy);
-      font-size: 26px;
-      line-height: 1;
-      cursor: pointer;
-      padding: 4px 8px;
-    }
+    .nav-overlay-title { font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+    .nav-close-btn { background: transparent; border: none; color: var(--ink-navy); font-size: 26px; line-height: 1; cursor: pointer; padding: 4px 8px; }
     .nav-list { list-style: none; margin: 10px 0 24px; }
     .nav-item { border-bottom: 1px solid rgba(31, 54, 71, 0.1); }
     .nav-trigger {
@@ -191,33 +145,12 @@
       text-transform: uppercase;
       cursor: pointer;
     }
-    .nav-sub {
-      display: none;
-      flex-direction: column;
-      gap: 10px;
-      padding: 0 4px 16px;
-    }
+    .nav-sub { display: none; flex-direction: column; gap: 10px; padding: 0 4px 16px; }
     .nav-sub.open { display: flex; }
-    .nav-sub a {
-      color: var(--ink-muted);
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 500;
-    }
-    .nav-sub a:hover { color: var(--ink-navy); }
-    .nav-meta-links {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      padding-top: 12px;
-      border-top: 1px solid var(--border-soft);
-    }
-    .nav-meta-links a {
-      color: var(--ink-navy);
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 500;
-    }
+    .nav-sub a { color: var(--ink-muted); text-decoration: none; font-size: 14px; font-weight: 500; }
+    .nav-meta-links { display: flex; flex-direction: column; gap: 14px; padding-top: 12px; border-top: 1px solid var(--border-soft); }
+    .nav-meta-links a { color: var(--ink-navy); text-decoration: none; font-size: 14px; font-weight: 500; }
+
     .container { max-width: 1120px; margin: 0 auto; padding: 20px 16px 64px; }
     .hero {
       background: var(--bg-card);
@@ -248,16 +181,9 @@
       margin-bottom: 14px;
     }
     .eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--baby-blue-dark); }
-    .hero h1 {
-      font-family: 'Fraunces', Georgia, serif;
-      font-size: 30px;
-      line-height: 1.15;
-      font-weight: 600;
-      margin-bottom: 12px;
-      color: var(--ink-navy);
-    }
+    .hero h1 { font-family: 'Fraunces', Georgia, serif; font-size: 30px; line-height: 1.15; font-weight: 600; margin-bottom: 12px; }
     @media (min-width: 768px) { .hero h1 { font-size: 40px; } }
-    .hero p { color: var(--ink-muted); font-size: 15px; margin-bottom: 20px; max-width: 520px; }
+    .hero p { color: var(--ink-muted); font-size: 15px; margin-bottom: 20px; max-width: 540px; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
     .btn-primary {
       background: var(--baby-blue-dark);
@@ -268,7 +194,10 @@
       font-weight: 600;
       font-size: 14px;
       cursor: pointer;
-      transition: 0.2s;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
     }
     .btn-primary:hover { background: var(--ink-navy); }
     .btn-outline {
@@ -281,39 +210,20 @@
       font-size: 14px;
       cursor: pointer;
     }
-    .spotlight-card {
+    .mission-card {
       background: var(--bg-baby-tint);
       border: 1px solid #C6DFEE;
       border-radius: var(--radius-md);
-      padding: 20px;
+      padding: 22px;
     }
-    .spotlight-tag {
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--baby-blue-dark);
-      margin-bottom: 6px;
-    }
-    .spotlight-card h3 { font-family: 'Fraunces', serif; font-size: 21px; margin-bottom: 6px; }
-    .spotlight-card p { font-size: 13.5px; color: var(--ink-muted); margin-bottom: 14px; }
-    .section-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      margin: 28px 0 14px;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .mission-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--baby-blue-dark); margin-bottom: 6px; }
+    .mission-card h3 { font-family: 'Fraunces', serif; font-size: 21px; margin-bottom: 8px; }
+    .mission-card p { font-size: 13.5px; color: var(--ink-muted); margin-bottom: 12px; }
+    .mission-list { list-style: none; font-size: 13px; color: var(--ink-navy); display: flex; flex-direction: column; gap: 6px; }
+
+    .section-head { display: flex; justify-content: space-between; align-items: flex-end; margin: 28px 0 14px; flex-wrap: wrap; gap: 8px; }
     .section-head h2 { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 600; }
-    .roster-pill-row {
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      padding-bottom: 8px;
-      margin-bottom: 20px;
-      scrollbar-width: none;
-    }
+    .roster-pill-row { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 20px; scrollbar-width: none; }
     .roster-pill-row::-webkit-scrollbar { display: none; }
     .brand-pill {
       white-space: nowrap;
@@ -325,87 +235,57 @@
       font-size: 13px;
       font-weight: 600;
       cursor: pointer;
-      transition: 0.2s;
     }
     .brand-pill.active { background: var(--baby-blue-dark); color: #FFFFFF; border-color: var(--baby-blue-dark); }
     .brand-pill.open-slot { border-style: dashed; color: var(--ink-muted); background: transparent; }
-    .product-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
-    @media (min-width: 768px) { .product-grid { grid-template-columns: repeat(4, 1fr); gap: 20px; } }
-    .product-card {
+
+    .brand-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 768px) { .brand-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; } }
+    .brand-card {
       background: var(--bg-card);
       border: 1px solid var(--border-soft);
       border-radius: var(--radius-md);
-      overflow: hidden;
+      padding: 20px;
+      box-shadow: var(--shadow-soft);
       display: flex;
       flex-direction: column;
-      transition: transform 0.2s, box-shadow 0.2s;
+      gap: 10px;
     }
-    .product-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-soft); }
-    .product-visual {
-      aspect-ratio: 1 / 1;
+    .brand-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .origin-tag {
       background: var(--bg-baby-tint);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      padding: 16px;
-      text-align: center;
-    }
-    .badge-partner {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      background: var(--bg-card);
       color: var(--ink-navy);
-      font-size: 10px;
-      font-weight: 700;
-      padding: 4px 8px;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--border-soft);
-    }
-    .badge-cherry {
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      background: var(--baby-blue);
-      color: var(--ink-navy);
-      font-size: 10px;
-      font-weight: 700;
-      padding: 4px 8px;
-      border-radius: var(--radius-pill);
-    }
-    .product-body { padding: 14px; display: flex; flex-direction: column; flex: 1; }
-    .product-brand {
       font-size: 11px;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--baby-blue-dark);
-      margin-bottom: 3px;
-    }
-    .product-title { font-size: 14.5px; font-weight: 600; margin-bottom: 6px; color: var(--ink-navy); }
-    .product-meta {
-      margin-top: auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-top: 10px;
-    }
-    .price { font-weight: 700; font-size: 15px; }
-    .add-btn {
-      background: var(--baby-blue-dark);
-      color: #FFFFFF;
-      border: none;
-      padding: 7px 13px;
+      padding: 4px 10px;
       border-radius: var(--radius-pill);
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
     }
-    .add-btn:hover { background: var(--ink-navy); }
+    .status-tag {
+      background: var(--baby-blue);
+      color: var(--ink-navy);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+    }
+    .brand-card h3 { font-family: 'Fraunces', serif; font-size: 21px; }
+    .brand-card p { font-size: 14px; color: var(--ink-muted); }
+    .brand-foot {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    .intro-link { color: var(--baby-blue-dark); text-decoration: none; cursor: pointer; background: none; border: none; font-weight: 700; font-size: 13px; }
+    .intro-link:hover { text-decoration: underline; }
+
+    .info-grid { margin-top: 28px; display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 768px) { .info-grid { grid-template-columns: repeat(2, 1fr); } }
     .info-card {
-      margin-top: 28px;
       background: var(--bg-card);
       border: 1px solid var(--border-soft);
       border-radius: var(--radius-lg);
@@ -414,6 +294,7 @@
     }
     .info-card h3 { font-family: 'Fraunces', serif; font-size: 22px; margin-bottom: 8px; }
     .info-card p { color: var(--ink-muted); font-size: 14px; }
+
     .apply-box {
       margin-top: 28px;
       background: var(--baby-blue-dark);
@@ -423,11 +304,11 @@
       display: grid;
       gap: 18px;
     }
-    @media (min-width: 768px) { .apply-box { grid-template-columns: 1.2fr 1fr; padding: 36px; align-items: center; } }
+    @media (min-width: 768px) { .apply-box { grid-template-columns: 1.15fr 1fr; padding: 36px; align-items: center; } }
     .apply-box h3 { font-family: 'Fraunces', serif; font-size: 24px; margin-bottom: 8px; }
     .apply-box p { color: var(--bg-baby-tint); font-size: 14px; }
     .apply-form { display: flex; flex-direction: column; gap: 10px; }
-    .apply-form input {
+    .apply-form input, .apply-form select {
       padding: 12px 14px;
       border-radius: var(--radius-md);
       border: 1px solid rgba(255, 255, 255, 0.35);
@@ -435,6 +316,7 @@
       color: #FFFFFF;
       font-size: 14px;
     }
+    .apply-form select option { color: var(--ink-navy); background: #FFFFFF; }
     .apply-form input::placeholder { color: var(--bg-baby-tint); }
     .form-note { font-size: 12px; color: var(--bg-baby-tint); min-height: 18px; }
     .btn-ivory {
@@ -447,44 +329,7 @@
       font-size: 14px;
       cursor: pointer;
     }
-    .drawer-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(31, 54, 71, 0.38);
-      display: none;
-      z-index: 60;
-    }
-    .drawer-backdrop.open { display: block; }
-    .drawer {
-      position: fixed;
-      top: 0;
-      right: 0;
-      width: 100%;
-      max-width: 380px;
-      height: 100%;
-      background: var(--bg-middleton);
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      box-shadow: -10px 0 30px rgba(31, 54, 71, 0.14);
-    }
-    .drawer-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--border-soft);
-    }
-    .cart-items { flex: 1; overflow-y: auto; padding: 16px 0; }
-    .cart-item {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 10px 0;
-      border-bottom: 1px solid var(--border-soft);
-      font-size: 14px;
-    }
-    .drawer-foot { border-top: 1px solid var(--border-soft); padding-top: 14px; }
+
     footer {
       border-top: 1px solid var(--border-soft);
       padding: 28px 16px;
@@ -496,18 +341,10 @@
       gap: 8px;
       background: var(--bg-middleton-deep);
     }
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 14px;
-    }
-    .footer-links a {
-      color: var(--ink-navy);
-      text-decoration: none;
-      font-weight: 600;
-    }
+    .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+    .footer-links a { color: var(--ink-navy); text-decoration: none; font-weight: 600; }
     .footer-links a:hover { text-decoration: underline; }
+
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -535,19 +372,15 @@
 </head>
 <body>
   <div class="top-bar">
-    <span>CURATED TOP 10 DOG BRANDS • FREE SHIPPING $75+</span>
+    <span>EUROPEAN BRAND AMBASSADORS • U.S. RETAIL ALIGNMENT ONLY</span>
     <div class="sister-switch">
       <a href="#top" class="active">OurDog</a>
-      <a href="https://ourcat.com" title="Sister Store">OurCat</a>
+      <a href="https://ourcat.com" title="Sister Division">OurCat</a>
     </div>
   </div>
   <header id="top">
     <div class="header-inner">
-      <div class="header-left">
-        <button class="icon-btn" onclick="toggleCart()">
-          Bag <span class="cart-badge" id="cartCount">0</span>
-        </button>
-      </div>
+      <div class="header-left">Trade Dossier</div>
       <a href="#top" class="brand-lockup" aria-label="OurDog Home">
         <img src="./logoourdog.png.jpg" alt="Our Dog" class="brand-logo-img" />
       </a>
@@ -568,14 +401,14 @@
       <li class="nav-item">
         <button class="nav-trigger" onclick="toggleSub(this)">Home <span>+</span></button>
         <div class="nav-sub">
-          <a href="#top" onclick="closeMenu()">Storefront Top</a>
-          <a href="https://ourcat.com" onclick="closeMenu()">Sister Store — OurCat.com</a>
+          <a href="#top" onclick="closeMenu()">Mission Overview</a>
+          <a href="https://ourcat.com" onclick="closeMenu()">Sister Division — OurCat.com</a>
         </div>
       </li>
       <li class="nav-item">
         <button class="nav-trigger" onclick="toggleSub(this)">Brands <span>+</span></button>
         <div class="nav-sub">
-          <a href="#brandsSection" onclick="closeMenu()">All Curated Brands</a>
+          <a href="#brandsSection" onclick="filterBrand('all'); closeMenu();">All Represented Brands</a>
           <a href="#brandsSection" onclick="filterBrand('RealBowl.com'); closeMenu();">RealBowl.com</a>
           <a href="#brandsSection" onclick="filterBrand('Heritage Lead'); closeMenu();">Heritage Lead</a>
           <a href="#brandsSection" onclick="filterBrand('Meadow Chew'); closeMenu();">Meadow Chew</a>
@@ -586,25 +419,25 @@
       <li class="nav-item">
         <button class="nav-trigger" onclick="toggleSub(this)">Roster <span>+</span></button>
         <div class="nav-sub">
-          <a href="#brandsSection" onclick="closeMenu()">5 Active • 5 Open Slots</a>
+          <a href="#brandsSection" onclick="closeMenu()">5 Active Mandates • 5 Open Slots</a>
         </div>
       </li>
       <li class="nav-item">
-        <button class="nav-trigger" onclick="toggleSub(this)">Partners <span>+</span></button>
+        <button class="nav-trigger" onclick="toggleSub(this)">Representation <span>+</span></button>
         <div class="nav-sub">
-          <a href="#partnerForm" onclick="closeMenu()">Apply for Brand Review</a>
+          <a href="#introForm" onclick="closeMenu()">Request Retailer Introduction</a>
         </div>
       </li>
       <li class="nav-item">
         <button class="nav-trigger" onclick="toggleSub(this)">About <span>+</span></button>
         <div class="nav-sub">
-          <a href="#about" onclick="closeMenu()">About OurDog</a>
+          <a href="#about" onclick="closeMenu()">Our Ambassador Mandate</a>
         </div>
       </li>
       <li class="nav-item">
         <button class="nav-trigger" onclick="toggleSub(this)">Contact <span>+</span></button>
         <div class="nav-sub">
-          <a href="#contact" onclick="closeMenu()">hello@ourdog.com</a>
+          <a href="#contact" onclick="closeMenu()">Trade & Buyer Desk</a>
         </div>
       </li>
     </ul>
@@ -618,61 +451,76 @@
   <main class="container">
     <section class="hero">
       <div>
-        <div class="eyebrow"><span class="eyebrow-dot"></span> Strict 10-Brand Curation</div>
-        <h1>Only ten brands earn a place in Our Dog’s house.</h1>
-        <p>No endless marketplace clutter. Every bowl, collar, and supplement is vetted for durability, clean materials, and daily function—anchored by our flagship partner, RealBowl.com.</p>
+        <div class="eyebrow"><span class="eyebrow-dot"></span> European-to-U.S. Brand Ambassadors</div>
+        <h1>Introducing Europe’s standout dog brands to America.</h1>
+        <p>OurDog is not a checkout store and does not sell or ship products directly. We act as a curated business card and brand ambassador—aligning European dog manufacturers not yet sold in the United States with major American retail buyers.</p>
         <div class="hero-actions">
-          <button class="btn-primary" onclick="filterBrand('all')">Shop All Curated Goods</button>
-          <button class="btn-outline" onclick="filterBrand('RealBowl.com')">Explore RealBowl</button>
+          <a href="#brandsSection" class="btn-primary">View Represented Brands</a>
+          <a href="#introForm" class="btn-outline">Request Buyer Introduction</a>
         </div>
       </div>
-      <div class="spotlight-card">
-        <div class="spotlight-tag">Founding Partner #01</div>
-        <h3>RealBowl.com</h3>
-        <p>Heavy-gauge, non-toxic stainless and ceramic feeding systems engineered to eliminate sliding, tipping, and bacteria buildup.</p>
-        <button class="btn-primary" style="width:100%;" onclick="filterBrand('RealBowl.com')">View RealBowl Lineup →</button>
+      <div class="mission-card">
+        <div class="mission-tag">Mission Statement</div>
+        <h3>Zero Direct Sales. Pure Alignment.</h3>
+        <p>We bridge proven European craftsmanship with U.S. national and specialty retail chains through direct executive introductions.</p>
+        <ul class="mission-list">
+          <li>• European-origin canine brands only</li>
+          <li>• Pre-U.S. retail entry focus</li>
+          <li>• Direct buyer, merchandising &amp; licensing intros</li>
+        </ul>
       </div>
     </section>
+
     <div class="section-head" id="brandsSection">
       <div>
-        <h2>The 10-Brand Roster (5 Active • 5 Open Slots)</h2>
+        <h2>Represented European Roster (5 Active • 5 Open Slots)</h2>
       </div>
-      <span style="font-size:13px; color:var(--ink-muted);">Tap a partner to filter</span>
+      <span style="font-size:13px; color:var(--ink-muted);">Filter by brand dossier</span>
     </div>
     <div class="roster-pill-row" id="brandFilters">
       <button class="brand-pill active" onclick="filterBrand('all', this)">All Brands (5)</button>
-      <button class="brand-pill" onclick="filterBrand('RealBowl.com', this)">01. RealBowl.com ★</button>
+      <button class="brand-pill" onclick="filterBrand('RealBowl.com', this)">01. RealBowl.com</button>
       <button class="brand-pill" onclick="filterBrand('Heritage Lead', this)">02. Heritage Lead</button>
       <button class="brand-pill" onclick="filterBrand('Meadow Chew', this)">03. Meadow Chew</button>
       <button class="brand-pill" onclick="filterBrand('Alpine Coat', this)">04. Alpine Coat</button>
       <button class="brand-pill" onclick="filterBrand('PurePaw Balm', this)">05. PurePaw Balm</button>
-      <button class="brand-pill open-slot" onclick="document.getElementById('partnerForm').scrollIntoView({behavior:'smooth'})">+ 5 Open Brand Slots</button>
+      <button class="brand-pill open-slot" onclick="document.getElementById('introForm').scrollIntoView({behavior:'smooth'})">+ 5 Open Mandates</button>
     </div>
-    <section class="product-grid" id="productGrid"></section>
-    <section class="apply-box" id="partnerForm">
+
+    <section class="brand-grid" id="brandGrid"></section>
+
+    <section class="info-grid">
+      <article class="info-card" id="about">
+        <h3>About OurDog</h3>
+        <p>OurDog operates as an independent brand-ambassador desk rather than an e-commerce merchant. We identify established European dog houses with strong home-market demand and no existing U.S. retail footprint, then present them directly to American department stores, pet chains, and category buyers.</p>
+      </article>
+      <article class="info-card" id="contact">
+        <h3>Contact &amp; Buyer Desk</h3>
+        <p>Retail buyers, merchandising directors, and European founders can initiate introductions below or reach our desk at <strong>hello@ourdog.com</strong>. All commercial terms, distribution territories, and MOQs are negotiated directly between the brand and the retailer.</p>
+      </article>
+    </section>
+
+    <section class="apply-box" id="introForm">
       <div>
-        <div style="font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--bg-middleton); font-weight:700; margin-bottom:6px;">Wholesale & Brand Partnerships</div>
-        <h3>5 of 10 Brand Slots Remain Open</h3>
-        <p>We partner with a maximum of 10 category-leading dog brands at any time. Submit your brand to be considered for one of our remaining five spots.</p>
+        <div style="font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--bg-middleton); font-weight:700; margin-bottom:6px;">Retailer Introductions &amp; Brand Mandates</div>
+        <h3>Connect a Brand with U.S. Retailers</h3>
+        <p>Use this dossier desk to request a buyer line-sheet introduction for one of our represented European brands—or to propose an unrepresented European brand for U.S. alignment.</p>
       </div>
-      <form class="apply-form" onsubmit="submitPartner(event)">
-        <input type="text" id="brandNameInput" placeholder="Brand Name & Website" required />
-        <input type="email" id="brandEmailInput" placeholder="Founder / Wholesale Email" required />
-        <button type="submit" class="btn-ivory" id="partnerSubmitBtn">Request Brand Review</button>
-        <div class="form-note" id="partnerNote"></div>
+      <form class="apply-form" onsubmit="submitInquiry(event)">
+        <select id="roleSelect" required>
+          <option value="U.S. Retailer / Buyer Introduction">U.S. Retailer / Buyer Introduction</option>
+          <option value="European Brand Mandate Inquiry">European Brand Mandate Inquiry</option>
+        </select>
+        <input type="text" id="orgInput" placeholder="Company / Retailer Name &amp; Website" required />
+        <input type="email" id="emailInput" placeholder="Executive / Buyer Email" required />
+        <button type="submit" class="btn-ivory" id="inquirySubmitBtn">Request Introduction</button>
+        <div class="form-note" id="inquiryNote"></div>
       </form>
     </section>
-    <section class="info-card" id="about">
-      <h3>About OurDog</h3>
-      <p>OurDog is a tightly edited storefront capped at ten dog brands per category cycle—built to spotlight durable gear, clean nutrition, and standout partners without marketplace noise.</p>
-    </section>
-    <section class="info-card" id="contact">
-      <h3>Contact</h3>
-      <p>For wholesale applications, press, or order questions, submit the partnership form above or write to <strong>hello@ourdog.com</strong>.</p>
-    </section>
   </main>
+
   <footer>
-    <div><strong>Our Dog</strong> • Curated Top 10 Dog Goods • Sister Store: <a href="https://ourcat.com" style="color:var(--ink-navy); font-weight:600;">OurCat.com</a></div>
+    <div><strong>Our Dog</strong> • European Dog Brand Ambassadors for U.S. Retail • Sister Division: <a href="https://ourcat.com" style="color:var(--ink-navy); font-weight:600;">OurCat.com</a></div>
     <div class="footer-links">
       <a href="#terms" onclick="openLegal('terms', event)">Terms</a>
       <a href="#conditions" onclick="openLegal('conditions', event)">Conditions</a>
@@ -680,6 +528,7 @@
     </div>
     <div>© 2027 OurDog. All rights reserved.</div>
   </footer>
+
   <div class="modal-backdrop" id="legalBackdrop" onclick="closeLegalOnBackdrop(event)">
     <div class="modal-card">
       <h3 id="legalTitle">Terms</h3>
@@ -687,52 +536,62 @@
       <button class="btn-primary" onclick="closeLegal()">Close</button>
     </div>
   </div>
-  <div class="drawer-backdrop" id="cartBackdrop" onclick="closeCartOnBackdrop(event)">
-    <div class="drawer">
-      <div class="drawer-head">
-        <strong style="font-family:'Fraunces',serif; font-size:19px;">Your Bag</strong>
-        <button class="icon-btn" onclick="toggleCart()">Close</button>
-      </div>
-      <div class="cart-items" id="cartItemsList">
-        <p style="color:var(--ink-muted); font-size:14px;">Your bag is currently empty.</p>
-      </div>
-      <div class="drawer-foot">
-        <div style="display:flex; justify-content:space-between; font-weight:700; margin-bottom:12px;">
-          <span>Subtotal</span>
-          <span id="cartSubtotal">$0.00</span>
-        </div>
-        <button class="btn-primary" style="width:100%;" onclick="alert('Ready to connect Stripe Checkout!')">Proceed to Checkout</button>
-      </div>
-    </div>
-  </div>
-  <script>
-    const FORM_ENDPOINT = '';
 
-    const PRODUCTS = [
-      { id: 1, brand: 'RealBowl.com', name: 'Weighted Deep-Dish Bowl (Large)', price: 54, badge: 'Anchor Partner', tag: 'Best Seller', icon: '🥣' },
-      { id: 2, brand: 'RealBowl.com', name: 'Slow-Feed Ridge Insert Bowl', price: 48, badge: 'Anchor Partner', tag: 'Vet Pick', icon: '🍲' },
-      { id: 3, brand: 'RealBowl.com', name: 'Double-Wall Travel Water Vessel', price: 42, badge: 'Anchor Partner', tag: '', icon: '🥤' },
-      { id: 4, brand: 'Heritage Lead', name: 'Bridle Leather & Solid Brass Leash', price: 68, badge: 'Slot 02', tag: '', icon: '🐕' },
-      { id: 5, brand: 'Meadow Chew', name: 'Single-Ingredient Bison Marrow Chews', price: 28, badge: 'Slot 03', tag: 'Organic', icon: '🦴' },
-      { id: 6, brand: 'Alpine Coat', name: 'Waxed Cotton Field Coat (Baby Blue)', price: 95, badge: 'Slot 04', tag: 'Limited', icon: '🧥' },
-      { id: 7, brand: 'PurePaw Balm', name: 'Beeswax & Shea Nose + Paw Salve', price: 22, badge: 'Slot 05', tag: '', icon: '🌿' },
-      { id: 8, brand: 'RealBowl.com', name: 'Silicone Anti-Slip Floor Mat', price: 32, badge: 'Anchor Partner', tag: '', icon: '🟦' }
+  <script>
+    const FORM_ENDPOINT = ''; // Paste your Formspree / Cloudflare Worker endpoint URL here
+
+    const BRANDS = [
+      {
+        name: 'RealBowl.com',
+        origin: 'Northern Italy',
+        status: 'New to U.S. Retail',
+        category: 'Feeding Systems',
+        summary: 'Architectural ceramic and weighted stainless feeding vessels built for European design studios—seeking U.S. specialty and department-store placement.'
+      },
+      {
+        name: 'Heritage Lead',
+        origin: 'France',
+        status: 'Buyer Dossier Ready',
+        category: 'Leads & Hardware',
+        summary: 'Saddlery-grade leather leads and solid brass fittings crafted in small European runs for retailers expanding premium hardgoods.'
+      },
+      {
+        name: 'Meadow Chew',
+        origin: 'Austria &amp; Alps',
+        status: 'U.S. Entry Open',
+        category: 'Functional Chews',
+        summary: 'Single-origin pasture chews with full traceability documentation prepared for American retail compliance review.'
+      },
+      {
+        name: 'Alpine Coat',
+        origin: 'Switzerland',
+        status: 'Seasonal Line-Sheet',
+        category: 'Apparel &amp; Weatherwear',
+        summary: 'Technical outerwear engineered for alpine rain and wind, positioned for U.S. outdoor and lifestyle retail assortments.'
+      },
+      {
+        name: 'PurePaw Balm',
+        origin: 'Denmark',
+        status: 'New to U.S. Retail',
+        category: 'Topical Care',
+        summary: 'Minimal-formula botanical paw and nose care packaged for clean-beauty and apothecary-led pet aisles.'
+      }
     ];
+
     const LEGAL = {
       terms: {
         title: 'Terms',
-        body: 'By using OurDog.com, you agree to use this storefront for lawful personal or wholesale inquiries. Product availability, pricing, and brand roster slots may change without notice.'
+        body: 'OurDog.com is an informational brand-ambassador directory. No consumer sales, orders, or fulfillment take place on this website.'
       },
       conditions: {
         title: 'Conditions',
-        body: 'Orders of $75 or more qualify for free standard shipping where available. Brand submissions are reviewed at OurDog’s discretion and do not guarantee roster placement.'
+        body: 'Brand profiles represent introduction mandates only. Wholesale pricing, exclusivity, supply agreements, and retail placement are governed solely by separate agreements between brands and buyers.'
       },
       privacy: {
         title: 'Privacy',
-        body: 'We collect only the information you voluntarily submit (such as wholesale inquiries) and shopping bag state required to operate the site. We do not sell personal data to third parties.'
+        body: 'Contact details submitted through this site are used strictly to coordinate retail introductions or ambassador inquiries and are not sold to third-party data brokers.'
       }
     };
-    let cart = [];
 
     function toggleMenu() {
       const overlay = document.getElementById('navOverlay');
@@ -753,82 +612,45 @@
       if (sign) sign.textContent = open ? '−' : '+';
     }
 
-    function renderProducts(filter = 'all') {
-      const grid = document.getElementById('productGrid');
-      const items = filter === 'all' ? PRODUCTS : PRODUCTS.filter(p => p.brand === filter);
-      grid.innerHTML = items.map(p => `
-        <article class="product-card">
-          <div class="product-visual">
-            <span class="badge-partner">${p.badge}</span>
-            ${p.tag ? `<span class="badge-cherry">${p.tag}</span>` : ''}
-            <div style="font-size:44px; margin-bottom:6px;">${p.icon}</div>
-            <span style="font-size:11px; color:var(--ink-muted); font-weight:600;">${p.brand}</span>
+    function renderBrands(filter = 'all') {
+      const grid = document.getElementById('brandGrid');
+      const items = filter === 'all' ? BRANDS : BRANDS.filter(b => b.name === filter);
+      grid.innerHTML = items.map(b => `
+        <article class="brand-card">
+          <div class="brand-top">
+            <span class="origin-tag">${b.origin} • ${b.category}</span>
+            <span class="status-tag">${b.status}</span>
           </div>
-          <div class="product-body">
-            <div class="product-brand">${p.brand}</div>
-            <div class="product-title">${p.name}</div>
-            <div class="product-meta">
-              <span class="price">$${p.price.toFixed(2)}</span>
-              <button class="add-btn" onclick="addToCart(${p.id})">Add</button>
-            </div>
+          <h3>${b.name}</h3>
+          <p>${b.summary}</p>
+          <div class="brand-foot">
+            <span>Direct Retail Intro Only</span>
+            <button class="intro-link" onclick="prefillIntro('${b.name.replace(/'/g, "\\'")}')">Request Intro →</button>
           </div>
         </article>
       `).join('');
     }
 
-    function filterBrand(brand, btnEl) {
-      renderProducts(brand);
+    function filterBrand(name, btnEl) {
+      renderBrands(name);
       document.querySelectorAll('#brandFilters .brand-pill').forEach(btn => btn.classList.remove('active'));
       if (btnEl) {
         btnEl.classList.add('active');
       } else {
-        const matching = Array.from(document.querySelectorAll('#brandFilters .brand-pill')).find(
-          b => b.textContent.toLowerCase().includes(brand.toLowerCase()) || (brand === 'all' && b.textContent.includes('All Brands'))
+        const match = Array.from(document.querySelectorAll('#brandFilters .brand-pill')).find(
+          b => b.textContent.toLowerCase().includes(name.toLowerCase()) || (name === 'all' && b.textContent.includes('All Brands'))
         );
-        if (matching) matching.classList.add('active');
+        if (match) match.classList.add('active');
       }
       document.getElementById('brandsSection').scrollIntoView({ behavior: 'smooth' });
     }
 
-    function addToCart(id) {
-      const product = PRODUCTS.find(p => p.id === id);
-      if (!product) return;
-      const existing = cart.find(item => item.id === id);
-      if (existing) {
-        existing.qty += 1;
-      } else {
-        cart.push({ ...product, qty: 1 });
-      }
-      updateCartUI();
-    }
-
-    function updateCartUI() {
-      const count = cart.reduce((sum, item) => sum + item.qty, 0);
-      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
-      document.getElementById('cartCount').textContent = count;
-      document.getElementById('cartSubtotal').textContent = `$${subtotal.toFixed(2)}`;
-      const list = document.getElementById('cartItemsList');
-      if (!cart.length) {
-        list.innerHTML = `<p style="color:var(--ink-muted); font-size:14px;">Your bag is currently empty.</p>`;
-        return;
-      }
-      list.innerHTML = cart.map(item => `
-        <div class="cart-item">
-          <div>
-            <strong>${item.name}</strong><br>
-            <span style="font-size:12px; color:var(--ink-muted);">$${item.price.toFixed(2)} × ${item.qty}</span>
-          </div>
-          <strong>$${(item.price * item.qty).toFixed(2)}</strong>
-        </div>
-      `).join('');
-    }
-
-    function toggleCart() {
-      document.getElementById('cartBackdrop').classList.toggle('open');
-    }
-
-    function closeCartOnBackdrop(e) {
-      if (e.target.id === 'cartBackdrop') toggleCart();
+    function prefillIntro(brandName) {
+      const org = document.getElementById('orgInput');
+      const note = document.getElementById('inquiryNote');
+      org.dataset.targetBrand = brandName;
+      note.textContent = `Selected dossier: ${brandName} (no direct purchase—buyer intro only).`;
+      document.getElementById('introForm').scrollIntoView({ behavior: 'smooth' });
     }
 
     function openLegal(key, e) {
@@ -847,18 +669,22 @@
       if (e.target.id === 'legalBackdrop') closeLegal();
     }
 
-    async function submitPartner(e) {
+    async function submitInquiry(e) {
       e.preventDefault();
-      const btn = document.getElementById('partnerSubmitBtn');
-      const note = document.getElementById('partnerNote');
+      const btn = document.getElementById('inquirySubmitBtn');
+      const note = document.getElementById('inquiryNote');
+      const orgInput = document.getElementById('orgInput');
       const payload = {
-        brand: document.getElementById('brandNameInput').value.trim(),
-        email: document.getElementById('brandEmailInput').value.trim()
+        inquiryType: document.getElementById('roleSelect').value,
+        targetBrand: orgInput.dataset.targetBrand || 'General Roster',
+        company: orgInput.value.trim(),
+        email: document.getElementById('emailInput').value.trim()
       };
 
       if (!FORM_ENDPOINT) {
-        btn.textContent = 'Application Received';
-        note.textContent = 'Preview mode only: add FORM_ENDPOINT to save submissions.';
+        btn.textContent = 'Introduction Logged';
+        note.textContent = 'Preview mode: add FORM_ENDPOINT to deliver inquiries to your inbox/forms.';
+        orgInput.dataset.targetBrand = '';
         e.target.reset();
         return;
       }
@@ -872,17 +698,18 @@
           body: JSON.stringify(payload)
         });
         if (!res.ok) throw new Error('Request failed');
-        btn.textContent = 'Application Received';
+        btn.textContent = 'Introduction Logged';
         note.textContent = 'Submitted.';
+        orgInput.dataset.targetBrand = '';
         e.target.reset();
       } catch (err) {
         btn.disabled = false;
-        btn.textContent = 'Request Brand Review';
-        note.textContent = 'Could not send—check your form endpoint.';
+        btn.textContent = 'Request Introduction';
+        note.textContent = 'Could not send—verify your form endpoint.';
       }
     }
 
-    renderProducts();
+    renderBrands();
   </script>
 </body>
 </html>
